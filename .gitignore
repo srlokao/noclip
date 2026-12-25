@@ -1,0 +1,7 @@
+/target/
+**/target/
+__pycache__/
+*.pyc
+/saida/
+/ferramentas/inno/
+/docs/REGRAS-EXECUTOR.md

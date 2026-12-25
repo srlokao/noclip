@@ -1,0 +1,10 @@
+name: Ideia
+description: Algo que o Noclip poderia fazer
+labels: [enhancement]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: O que você queria que ele fizesse?
+    validations:
+      required: true

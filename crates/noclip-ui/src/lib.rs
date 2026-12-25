@@ -1,0 +1,12 @@
+pub mod animacao;
+pub mod campo;
+pub mod cena;
+pub mod diagnostico;
+pub mod formas;
+pub mod icones;
+pub mod janela;
+pub mod leitor;
+pub mod motor;
+pub mod realces;
+pub mod texto;
+pub mod vistas;

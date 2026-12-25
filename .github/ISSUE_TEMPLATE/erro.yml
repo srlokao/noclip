@@ -1,0 +1,22 @@
+name: Algo deu errado
+description: O Noclip travou, errou ou fez o que não devia
+labels: [bug]
+body:
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu?
+      description: O que você pediu, o que ele fez e o que você esperava.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostico
+    attributes:
+      label: Diagnóstico
+      description: Botão direito na ilha, "Diagnóstico e dados", "Abrir diagnóstico", "Copiar". Cole aqui.
+      render: text
+  - type: input
+    id: windows
+    attributes:
+      label: Versão do Windows
+      placeholder: Windows 11 24H2

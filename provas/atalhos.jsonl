@@ -1,0 +1,794 @@
+{"funcao":"resolve","entrada":{"task":"","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"Abre o YouTube e pesquisa lo-fi","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":"Pesquisando lo-fi no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"Noclip, abre o youtube pra mim","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"aba anterior","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"ctrl+shift+tab","reason":"Voltando para a aba anterior"}]}
+{"funcao":"resolve","entrada":{"task":"aba anterior","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+shift+tab","reason":"Voltando para a aba anterior"}]}
+{"funcao":"resolve","entrada":{"task":"abra o primeiro resultado","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre 10 abas","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"}]}
+{"funcao":"resolve","entrada":{"task":"abre 25 abas","apps":["Brave"],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre 5 abas","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 5 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 5 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 5 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 5 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 5 novas abas"}]}
+{"funcao":"resolve","entrada":{"task":"abre a busca na página","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+f","reason":"Abrindo a busca na página"}]}
+{"funcao":"resolve","entrada":{"task":"abre a calculadora e abre 10 abas","apps":["Calculadora"],"windows":[{"$tipo":"tupla","itens":[1,"app.py"]}]},"saida":[{"action":"open_app","name":"Calculadora","reason":"Abrindo Calculadora"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"}]}
+{"funcao":"resolve","entrada":{"task":"abre a calculadora","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_app","name":"Calculadora","reason":"Abrindo Calculadora"}]}
+{"funcao":"resolve","entrada":{"task":"abre a pasta downloads","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre as opções","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre dez guias","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"}]}
+{"funcao":"resolve","entrada":{"task":"abre github.com/x","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://github.com/x","reason":"Abrindo github.com"}]}
+{"funcao":"resolve","entrada":{"task":"abre https://www.exemplo.com.br/a?b=1","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.exemplo.com.br/a?b=1","reason":"Abrindo www.exemplo.com.br"}]}
+{"funcao":"resolve","entrada":{"task":"abre o Bloco de Notas.","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"focus_window","window_id":2,"reason":"Indo para Bloco de Notas"}]}
+{"funcao":"resolve","entrada":{"task":"abre o Prompt de Comando","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":[{"action":"open_app","name":"Prompt de Comando","reason":"Abrindo Prompt de Comando"}]}
+{"funcao":"resolve","entrada":{"task":"abre o Spotify","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"focus_window","window_id":3,"reason":"Indo para Spotify"}]}
+{"funcao":"resolve","entrada":{"task":"abre o WhatsApp","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_app","name":"WhatsApp","reason":"Abrindo WhatsApp"}]}
+{"funcao":"resolve","entrada":{"task":"abre o YouTube e pesquisa lo-fi","apps":[],"windows":[]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":"Pesquisando lo-fi no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"abre o YouTube","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"abre o YouTube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"abre o YouTube, pesquisa lo-fi","apps":[],"windows":[]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":"Pesquisando lo-fi no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"abre o arquivo relatorio.docx","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o brava e abre 10 abas","apps":["Brave","Calculadora"],"windows":[]},"saida":[{"action":"open_app","name":"Brave","reason":"Abrindo Brave"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"}]}
+{"funcao":"resolve","entrada":{"task":"abre o brava e abre 10 abas","apps":["Brave","Calculadora"],"windows":[{"$tipo":"tupla","itens":[3,"Google - Brave"]}]},"saida":[{"action":"focus_window","window_id":3,"reason":"Indo para Brave"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"}]}
+{"funcao":"resolve","entrada":{"task":"abre o brava e abre 10 abas","apps":["Brave"],"windows":[{"$tipo":"tupla","itens":[1,"app.py"]},{"$tipo":"tupla","itens":[3,"Página - Brave"]}]},"saida":[{"action":"focus_window","window_id":3,"reason":"Indo para Brave"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"},{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"}]}
+{"funcao":"resolve","entrada":{"task":"abre o chrome","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"focus_window","window_id":1,"reason":"Indo para Google Chrome"}]}
+{"funcao":"resolve","entrada":{"task":"abre o drive","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o e-mail do chefe","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o editor do registro","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_app","name":"Editor do Registro","reason":"Abrindo Editor do Registro"}]}
+{"funcao":"resolve","entrada":{"task":"abre o menu","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o notas","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o paint","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_app","name":"Paint","reason":"Abrindo Paint"}]}
+{"funcao":"resolve","entrada":{"task":"abre o powershell","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o script.py","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o site mercadolivre.com.br","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://mercadolivre.com.br","reason":"Abrindo mercadolivre.com.br"}]}
+{"funcao":"resolve","entrada":{"task":"abre o spotify e pesquisa lo-fi","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o video de jazz","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube ai","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube aí por favor","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e depois pesquisa lo-fi","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e manda pro joao","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e o gmail","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa como ganhar dinheiro no google","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa gatos e cachorros","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa lo-fi e bota pra tocar","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa lo-fi e escolhe o primeiro","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa lo-fi e manda pro joão","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa lo-fi, curte o primeiro","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa lo-fi, por favor","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":"Pesquisando lo-fi no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"abre o youtube e pesquisa tutorial de ai","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=tutorial+de+ai","reason":"Pesquisando tutorial de ai no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"abre o youtube, depois o gmail","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre o zap","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_app","name":"WhatsApp","reason":"Abrindo WhatsApp"}]}
+{"funcao":"resolve","entrada":{"task":"abre relatorio.pdf","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre spotify e toca rock","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre um site","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre uma ferramenta","apps":["Bloco de Notas","Spotify","Prompt de Comando"],"windows":[{"$tipo":"tupla","itens":[1,"Página Inicial - Google Chrome"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"abre uma nova aba","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo uma nova aba"}]}
+{"funcao":"resolve","entrada":{"task":"acha o botão","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"apaga o arquivo","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"apaga","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"aperta enter","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"arrasta o arquivo","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"atualiza a página","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"ctrl+r","reason":"Atualizando a página"}]}
+{"funcao":"resolve","entrada":{"task":"atualiza","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"avança no formulário","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"busca fone bluetooth na Amazon","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.amazon.com.br/s?k=fone+bluetooth","reason":"Pesquisando fone bluetooth na Amazon"}]}
+{"funcao":"resolve","entrada":{"task":"clica ali","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clica e digita","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clica em salvar e fecha","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clica no botão","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clica no canvas","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clica no link","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clica","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clique em Pesquisar","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clique no botão Comprar agora","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clique no jazz","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clique no link Jazz ao vivo","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"clique no menu","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"cola e abre","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"confere o formulário","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"desce a página","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"scroll","x":500,"y":500,"amount":-3,"reason":"Rolando para baixo"}]}
+{"funcao":"resolve","entrada":{"task":"desce","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"digita no chrome","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"digita x","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"digite \"João\" no campo de busca e clique em Pesquisar","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"envia","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"escreve olá mundo no bloco de notas","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"espera a partida","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"espera longa","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"espera responderem","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"espera","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"exclui o item","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"faz algo complexo","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"faz isso","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"faz login no site","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"faz login","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"fecha a aba","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"ctrl+w","reason":"Fechando a aba"}]}
+{"funcao":"resolve","entrada":{"task":"fecha o chrome","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"fica de olho até eu mandar parar","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"finaliza compra","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"joga gartic e chuta as palavras","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"já carregou?","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"leia o detalhe","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"limpa","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"manda oi 20 vezes no chat do jogo","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"manda oi 5 vezes no chat do jogo","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"manda oi no whatsapp","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"manda oi pro João no WhatsApp","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"mexe no editor","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"muda chave no registro","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"muda de janela e faz algo","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"muda pra janela do gmail","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"focus_window","window_id":1,"reason":"Indo para a janela do gmail"}]}
+{"funcao":"resolve","entrada":{"task":"nova aba","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo uma nova aba"}]}
+{"funcao":"resolve","entrada":{"task":"nova aba","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo uma nova aba"}]}
+{"funcao":"resolve","entrada":{"task":"não abre o brave e abre 10 abas","apps":["Brave"],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"não abre o youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"olha a tela","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"organiza tudo isso","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"passe pra guia seguinte","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pausa o vídeo aí no meio","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pesquisa café com leite no Google","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.google.com/search?q=caf%C3%A9+com+leite","reason":"Pesquisando café com leite no Google"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa como apagar fotos no google","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.google.com/search?q=como+apagar+fotos","reason":"Pesquisando como apagar fotos no Google"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa como baixar e instalar python no google","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.google.com/search?q=como+baixar+e+instalar+python","reason":"Pesquisando como baixar e instalar python no Google"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa gatos e cachorros no youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=gatos+e+cachorros","reason":"Pesquisando gatos e cachorros no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa gatos no youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=gatos","reason":"Pesquisando gatos no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa gatos, cachorros no youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=gatos%2C+cachorros","reason":"Pesquisando gatos, cachorros no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa lo-fi e bota pra tocar no youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pesquisa lo-fi e coloca em tela cheia no youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pesquisa lo-fi","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pesquisa no google como vender no mercado livre","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pesquisa no google o que é python","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.google.com/search?q=o+que+%C3%A9+python","reason":"Pesquisando o que é python no Google"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa no youtube lo-fi e dá like","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pesquisa no youtube por AI","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=AI","reason":"Pesquisando AI no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa no youtube por Lo-Fi Beats","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=Lo-Fi+Beats","reason":"Pesquisando Lo-Fi Beats no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa o preço do iphone no mercado livre e me manda no whatsapp","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"pesquisa tom e jerry no youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com/results?search_query=tom+e+jerry","reason":"Pesquisando tom e jerry no YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"pesquisa x no Google","apps":[],"windows":[]},"saida":[{"action":"open_url","url":"https://www.google.com/search?q=x","reason":"Pesquisando x no Google"}]}
+{"funcao":"resolve","entrada":{"task":"procura notebook gamer no Mercado Livre","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://lista.mercadolivre.com.br/notebook-gamer","reason":"Pesquisando notebook gamer no Mercado Livre"}]}
+{"funcao":"resolve","entrada":{"task":"próxima aba","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"ctrl+tab","reason":"Indo para a próxima aba"}]}
+{"funcao":"resolve","entrada":{"task":"próxima aba","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+tab","reason":"Indo para a próxima aba"}]}
+{"funcao":"resolve","entrada":{"task":"próxima página","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"põe Djavan pra tocar","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"qual o resultado?","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"resuma esta página","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"rola a página","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"rola para baixo","apps":[],"windows":[]},"saida":[{"action":"scroll","x":500,"y":500,"amount":-3,"reason":"Rolando para baixo"}]}
+{"funcao":"resolve","entrada":{"task":"rola para cima","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"scroll","x":500,"y":500,"amount":3,"reason":"Rolando para cima"}]}
+{"funcao":"resolve","entrada":{"task":"rola para cima","apps":[],"windows":[]},"saida":[{"action":"scroll","x":500,"y":500,"amount":3,"reason":"Rolando para cima"}]}
+{"funcao":"resolve","entrada":{"task":"rola pra baixo","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"scroll","x":500,"y":500,"amount":-3,"reason":"Rolando para baixo"}]}
+{"funcao":"resolve","entrada":{"task":"salva o documento","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"sobe a tela","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"scroll","x":500,"y":500,"amount":3,"reason":"Rolando para cima"}]}
+{"funcao":"resolve","entrada":{"task":"tarefa com renovação","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"tarefa demorada","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"tarefa longa","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"toca rock","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"toque o primeiro vídeo","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"vai ao fim da página","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+end","reason":"Indo ao fim da página"}]}
+{"funcao":"resolve","entrada":{"task":"vai ao topo da página","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+home","reason":"Indo ao início da página"}]}
+{"funcao":"resolve","entrada":{"task":"vai para o youtube","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"focus_window","window_id":5,"reason":"Indo para a janela do youtube"}]}
+{"funcao":"resolve","entrada":{"task":"vai pra aba 3","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+3","reason":"Indo para a aba 3"}]}
+{"funcao":"resolve","entrada":{"task":"vai pra aba Gmail - Entrada","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"vai pra aba de email","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"vai pra aba do Gmail","apps":[],"windows":[]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"vai pra janela do chrome e fecha","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"vai pra janela do explorador","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":null}
+{"funcao":"resolve","entrada":{"task":"vai pra janela do vs code","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"focus_window","window_id":4,"reason":"Indo para a janela do vs code"}]}
+{"funcao":"resolve","entrada":{"task":"vai pra próxima aba","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"ctrl+tab","reason":"Indo para a próxima aba"}]}
+{"funcao":"resolve","entrada":{"task":"você pode abrir o youtube?","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}]}
+{"funcao":"resolve","entrada":{"task":"volta","apps":["Spotify","Bloco de Notas","Google Chrome","Calculadora","Microsoft Edge","Visual Studio Code","Editor do Registro","Windows PowerShell","Paint","Paint 3D","WhatsApp"],"windows":[{"$tipo":"tupla","itens":[1,"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"]},{"$tipo":"tupla","itens":[2,"Sem título - Bloco de Notas"]},{"$tipo":"tupla","itens":[3,"Spotify Premium"]},{"$tipo":"tupla","itens":[4,"app.py - projeto - Visual Studio Code"]},{"$tipo":"tupla","itens":[5,"YouTube - Google Chrome"]},{"$tipo":"tupla","itens":[6,"Downloads"]}]},"saida":[{"action":"hotkey","keys":"alt+left","reason":"Voltando uma página"}]}
+{"funcao":"resolve","entrada":{"task":"última aba","apps":[],"windows":[]},"saida":[{"action":"hotkey","keys":"ctrl+9","reason":"Indo para a última aba"}]}
+{"funcao":"target","entrada":{"task":"abra o primeiro resultado"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre as opções"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre configurações"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre o menu"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre o video de jazz"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre o youtube e pesquisa gatos e cachorros"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre spotify e toca rock"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre um site"},"saida":null}
+{"funcao":"target","entrada":{"task":"abre uma ferramenta"},"saida":null}
+{"funcao":"target","entrada":{"task":"acha o botão"},"saida":null}
+{"funcao":"target","entrada":{"task":"apaga"},"saida":null}
+{"funcao":"target","entrada":{"task":"aperta enter"},"saida":{"$tipo":"tupla","itens":["click","enter",""]}}
+{"funcao":"target","entrada":{"task":"arrasta o arquivo"},"saida":null}
+{"funcao":"target","entrada":{"task":"avança no formulário"},"saida":null}
+{"funcao":"target","entrada":{"task":"clica ali"},"saida":null}
+{"funcao":"target","entrada":{"task":"clica e digita"},"saida":null}
+{"funcao":"target","entrada":{"task":"clica em salvar e fecha"},"saida":null}
+{"funcao":"target","entrada":{"task":"clica no botão"},"saida":null}
+{"funcao":"target","entrada":{"task":"clica no canvas"},"saida":{"$tipo":"tupla","itens":["click","canvas",""]}}
+{"funcao":"target","entrada":{"task":"clica no jazz"},"saida":{"$tipo":"tupla","itens":["click","jazz",""]}}
+{"funcao":"target","entrada":{"task":"clica no link"},"saida":null}
+{"funcao":"target","entrada":{"task":"clica"},"saida":null}
+{"funcao":"target","entrada":{"task":"clique em Buscar e envie"},"saida":null}
+{"funcao":"target","entrada":{"task":"clique em Pesquisar"},"saida":{"$tipo":"tupla","itens":["click","pesquisar",""]}}
+{"funcao":"target","entrada":{"task":"clique em jazz"},"saida":{"$tipo":"tupla","itens":["click","jazz",""]}}
+{"funcao":"target","entrada":{"task":"clique no botão Comprar agora"},"saida":{"$tipo":"tupla","itens":["click","comprar agora","botao"]}}
+{"funcao":"target","entrada":{"task":"clique no botão"},"saida":null}
+{"funcao":"target","entrada":{"task":"clique no jazz"},"saida":{"$tipo":"tupla","itens":["click","jazz",""]}}
+{"funcao":"target","entrada":{"task":"clique no link Jazz ao vivo"},"saida":{"$tipo":"tupla","itens":["click","jazz ao vivo","link"]}}
+{"funcao":"target","entrada":{"task":"clique no menu"},"saida":{"$tipo":"tupla","itens":["click","menu",""]}}
+{"funcao":"target","entrada":{"task":"cola e abre"},"saida":null}
+{"funcao":"target","entrada":{"task":"confere o formulário"},"saida":null}
+{"funcao":"target","entrada":{"task":"digita no chrome"},"saida":null}
+{"funcao":"target","entrada":{"task":"digita x"},"saida":null}
+{"funcao":"target","entrada":{"task":"digite \"João\" no campo de busca e clique em Pesquisar"},"saida":{"$tipo":"tupla","itens":["search","pesquisar","João"]}}
+{"funcao":"target","entrada":{"task":"envia"},"saida":null}
+{"funcao":"target","entrada":{"task":"escreve olá mundo no bloco de notas"},"saida":null}
+{"funcao":"target","entrada":{"task":"espera a partida"},"saida":null}
+{"funcao":"target","entrada":{"task":"espera longa"},"saida":null}
+{"funcao":"target","entrada":{"task":"espera responderem"},"saida":null}
+{"funcao":"target","entrada":{"task":"espera"},"saida":null}
+{"funcao":"target","entrada":{"task":"exclui o item"},"saida":null}
+{"funcao":"target","entrada":{"task":"faz algo complexo"},"saida":null}
+{"funcao":"target","entrada":{"task":"faz isso"},"saida":null}
+{"funcao":"target","entrada":{"task":"faz login no site"},"saida":null}
+{"funcao":"target","entrada":{"task":"faz login"},"saida":null}
+{"funcao":"target","entrada":{"task":"fica de olho até eu mandar parar"},"saida":null}
+{"funcao":"target","entrada":{"task":"finaliza compra"},"saida":null}
+{"funcao":"target","entrada":{"task":"joga gartic e chuta as palavras"},"saida":null}
+{"funcao":"target","entrada":{"task":"já carregou?"},"saida":null}
+{"funcao":"target","entrada":{"task":"leia o detalhe"},"saida":null}
+{"funcao":"target","entrada":{"task":"limpa"},"saida":null}
+{"funcao":"target","entrada":{"task":"manda oi 20 vezes no chat do jogo"},"saida":null}
+{"funcao":"target","entrada":{"task":"manda oi 5 vezes no chat do jogo"},"saida":null}
+{"funcao":"target","entrada":{"task":"manda oi no whatsapp"},"saida":null}
+{"funcao":"target","entrada":{"task":"mexe no editor"},"saida":null}
+{"funcao":"target","entrada":{"task":"muda chave no registro"},"saida":null}
+{"funcao":"target","entrada":{"task":"muda de janela e faz algo"},"saida":null}
+{"funcao":"target","entrada":{"task":"não clique em Buscar"},"saida":null}
+{"funcao":"target","entrada":{"task":"olha a tela"},"saida":null}
+{"funcao":"target","entrada":{"task":"organiza tudo isso"},"saida":null}
+{"funcao":"target","entrada":{"task":"passe pra guia seguinte"},"saida":null}
+{"funcao":"target","entrada":{"task":"pausa o vídeo aí no meio"},"saida":null}
+{"funcao":"target","entrada":{"task":"pesquisa gatos e cachorros no youtube"},"saida":null}
+{"funcao":"target","entrada":{"task":"pesquisa gatos no youtube"},"saida":null}
+{"funcao":"target","entrada":{"task":"pesquisa gatos, cachorros no youtube"},"saida":null}
+{"funcao":"target","entrada":{"task":"próxima página"},"saida":null}
+{"funcao":"target","entrada":{"task":"põe Djavan pra tocar"},"saida":null}
+{"funcao":"target","entrada":{"task":"resuma esta página"},"saida":null}
+{"funcao":"target","entrada":{"task":"salva o documento"},"saida":null}
+{"funcao":"target","entrada":{"task":"tarefa com renovação"},"saida":null}
+{"funcao":"target","entrada":{"task":"tarefa demorada"},"saida":null}
+{"funcao":"target","entrada":{"task":"tarefa longa"},"saida":null}
+{"funcao":"target","entrada":{"task":"toca rock"},"saida":null}
+{"funcao":"target","entrada":{"task":"toque o primeiro vídeo"},"saida":null}
+{"funcao":"target","entrada":{"task":"vai pra aba Gmail - Entrada"},"saida":{"$tipo":"tupla","itens":["tab","gmail - entrada",""]}}
+{"funcao":"target","entrada":{"task":"vai pra aba de email"},"saida":{"$tipo":"tupla","itens":["tab","email",""]}}
+{"funcao":"target","entrada":{"task":"vai pra aba do Gmail"},"saida":{"$tipo":"tupla","itens":["tab","gmail",""]}}
+{"funcao":"tab_step","entrada":{"title":"email","tabs":[{"$tipo":"dataclass","modulo":"janelas","classe":"TabInfo","campos":{"id":7,"window_id":1,"title":"Meu correio","active":false}}]},"saida":null}
+{"funcao":"tab_step","entrada":{"title":"gmail - entrada","tabs":[{"$tipo":"dataclass","modulo":"janelas","classe":"TabInfo","campos":{"id":7,"window_id":1,"title":"Gmail - Entrada","active":false}}]},"saida":{"action":"switch_tab","tab_id":7,"reason":"Indo para a aba solicitada"}}
+{"funcao":"tab_step","entrada":{"title":"gmail","tabs":[{"$tipo":"dataclass","modulo":"janelas","classe":"TabInfo","campos":{"id":1,"window_id":1,"title":"Gmail","active":false}},{"$tipo":"dataclass","modulo":"janelas","classe":"TabInfo","campos":{"id":2,"window_id":1,"title":"Gmail","active":false}}]},"saida":null}
+{"funcao":"tab_step","entrada":{"title":"gmail","tabs":[{"$tipo":"dataclass","modulo":"janelas","classe":"TabInfo","campos":{"id":7,"window_id":1,"title":"Gmail - Entrada","active":false}}]},"saida":{"action":"switch_tab","tab_id":7,"reason":"Indo para a aba solicitada"}}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","canvas",""]},"elements":[]},"saida":null}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","comprar agora","botao"]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":1,"role":"Edit","name":"Busca","rect":{"$tipo":"tupla","itens":[180,110,300,152]},"rel_rect":{"$tipo":"tupla","itens":[80,10,200,52]},"clickable":{"$tipo":"tupla","itens":[220,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[7]}}},{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":2,"role":"Button","name":"Comprar agora","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":[{"action":"click","element_id":2,"reason":"Clicando em Comprar agora"}]}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","enter",""]},"elements":[]},"saida":null}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","jazz ao vivo","link"]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":7,"role":"Hyperlink","name":"Jazz ao vivo","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":[{"action":"click","element_id":7,"reason":"Clicando em Jazz ao vivo"}]}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","jazz",""]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":7,"role":"Hyperlink","name":"Jazz ao vivo","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":null}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","menu",""]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":3,"role":"Button","name":"Menu","rect":{"$tipo":"tupla","itens":[180,110,300,152]},"rel_rect":{"$tipo":"tupla","itens":[80,10,200,52]},"clickable":{"$tipo":"tupla","itens":[220,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":[{"action":"click","element_id":3,"reason":"Clicando em Menu"}]}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","menu",""]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":7,"role":"Hyperlink","name":"Menu","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":[{"action":"click","element_id":7,"reason":"Clicando em Menu"}]}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","pesquisar",""]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":1,"role":"Edit","name":"Busca","rect":{"$tipo":"tupla","itens":[180,110,300,152]},"rel_rect":{"$tipo":"tupla","itens":[80,10,200,52]},"clickable":{"$tipo":"tupla","itens":[220,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[7]}}},{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":2,"role":"Button","name":"Pesquisar","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":[{"action":"click","element_id":2,"reason":"Clicando em Pesquisar"}]}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["click","pesquisar",""]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":2,"role":"Button","name":"Pesquisar","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}},{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":2,"role":"Button","name":"Pesquisar","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":null}
+{"funcao":"control_steps","entrada":{"request":{"$tipo":"tupla","itens":["search","pesquisar","João"]},"elements":[{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":1,"role":"Edit","name":"Busca","rect":{"$tipo":"tupla","itens":[180,110,300,152]},"rel_rect":{"$tipo":"tupla","itens":[80,10,200,52]},"clickable":{"$tipo":"tupla","itens":[220,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[7]}}},{"$tipo":"dataclass","modulo":"uia","classe":"UIElement","campos":{"element_id":2,"role":"Button","name":"Pesquisar","rect":{"$tipo":"tupla","itens":[350,110,470,152]},"rel_rect":{"$tipo":"tupla","itens":[250,10,370,52]},"clickable":{"$tipo":"tupla","itens":[400,130]},"patterns":[],"states":{},"runtime_id":{"$tipo":"tupla","itens":[]}}}]},"saida":[{"action":"click","element_id":1,"reason":"Selecionando a pesquisa"},{"action":"type","text":"João","reason":"Digitando na pesquisa"},{"action":"click","element_id":2,"reason":"Clicando em Pesquisar"}]}
+{"funcao":"search_prefix","entrada":{"task":"abra o primeiro resultado"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre 10 abas"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre a calculadora e abre 10 abas"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre as opções"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o Gmail e responde"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o Prompt de Comando"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o YouTube e pesquisa lo-fi e toca o primeiro"},"saida":"abre o YouTube e pesquisa lo-fi"}
+{"funcao":"search_prefix","entrada":{"task":"abre o YouTube"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o YouTube, pesquisa lo-fi e clica no primeiro vídeo"},"saida":"abre o YouTube, pesquisa lo-fi"}
+{"funcao":"search_prefix","entrada":{"task":"abre o YouTube, pesquisa lo-fi e coloca o primeiro vídeo"},"saida":"abre o YouTube, pesquisa lo-fi"}
+{"funcao":"search_prefix","entrada":{"task":"abre o brava e abre 10 abas"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o menu e clica no jazz"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o menu"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o navegador"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre o video de jazz"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre spotify e toca rock"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre um site"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"abre uma ferramenta"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"acha o botão"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"apaga"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"aperta enter"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"arrasta o arquivo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"avança no formulário"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clica ali"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clica e digita"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clica no botão"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clica no canvas"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clica no link"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clica"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clique em Pesquisar"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clique no botão Comprar agora"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clique no jazz"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clique no link Jazz ao vivo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"clique no menu e depois clique no jazz"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"cola e abre"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"confere o formulário"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"digita no chrome"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"digita x"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"digite \"João\" no campo de busca e clique em Pesquisar"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"envia"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"escreve olá mundo no bloco de notas"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"espera a partida"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"espera longa"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"espera responderem"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"espera"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"exclui o item"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"faz algo complexo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"faz isso"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"faz login no site"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"faz login"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"fica de olho até eu mandar parar"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"finaliza compra"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"joga gartic e chuta as palavras"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"já carregou?"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"leia o detalhe"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"limpa"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"manda oi 20 vezes no chat do jogo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"manda oi 5 vezes no chat do jogo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"manda oi no whatsapp"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"mexe no editor"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"muda chave no registro"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"muda de janela e faz algo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"olha a tela"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"organiza tudo isso"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"passe pra guia seguinte"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"pausa o vídeo aí no meio"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"pesquisa X e envia"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"próxima aba"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"próxima página"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"põe Djavan pra tocar"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"resuma esta página"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"rola para baixo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"salva o documento"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"se der pesquisa X no Google e mostra o resultado"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"tarefa com renovação"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"tarefa demorada"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"tarefa longa"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"toca rock"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"toque o primeiro vídeo"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"vai pra aba 3"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"vai pra aba Gmail - Entrada"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"vai pra aba de email"},"saida":null}
+{"funcao":"search_prefix","entrada":{"task":"vai pra aba do Gmail"},"saida":null}
+{"funcao":"asks_active_title","entrada":{"task":"abra o primeiro resultado"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre 10 abas"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre a calculadora e abre 10 abas"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre as opções"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o Prompt de Comando"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o YouTube e pesquisa lo-fi e toca o primeiro"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o YouTube"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o YouTube, pesquisa lo-fi e clica no primeiro vídeo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o YouTube, pesquisa lo-fi e coloca o primeiro vídeo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o brava e abre 10 abas"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o menu e clica no jazz"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o menu"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre o video de jazz"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre spotify e toca rock"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre um site"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"abre uma ferramenta"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"acha o botão"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"apaga"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"aperta enter"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"arrasta o arquivo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"avança no formulário"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clica ali"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clica e digita"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clica no botão"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clica no canvas"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clica no link"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clica"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clique em Pesquisar"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clique no botão Comprar agora"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clique no jazz"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clique no link Jazz ao vivo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"clique no menu e depois clique no jazz"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"cola e abre"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"confere o formulário"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"digita no chrome"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"digita x"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"digite \"João\" no campo de busca e clique em Pesquisar"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"envia"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"escreve olá mundo no bloco de notas"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"espera a partida"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"espera longa"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"espera responderem"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"espera"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"exclui o item"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"faz algo complexo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"faz isso"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"faz login no site"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"faz login"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"fica de olho até eu mandar parar"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"finaliza compra"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"joga gartic e chuta as palavras"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"já carregou?"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"leia o detalhe"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"limpa"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"manda oi 20 vezes no chat do jogo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"manda oi 5 vezes no chat do jogo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"manda oi no whatsapp"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"mexe no editor"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"muda chave no registro"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"muda de janela e faz algo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"olha a tela"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"organiza tudo isso"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"passe pra guia seguinte"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"pausa o vídeo aí no meio"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"próxima aba"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"próxima página"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"põe Djavan pra tocar"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"qual a janela ativa?"},"saida":true}
+{"funcao":"asks_active_title","entrada":{"task":"resuma esta página"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"rola para baixo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"salva o documento"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"tarefa com renovação"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"tarefa demorada"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"tarefa longa"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"toca rock"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"toque o primeiro vídeo"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"vai pra aba 3"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"vai pra aba Gmail - Entrada"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"vai pra aba de email"},"saida":false}
+{"funcao":"asks_active_title","entrada":{"task":"vai pra aba do Gmail"},"saida":false}
+{"funcao":"_fold","entrada":{"text":"AI"},"saida":"ai"}
+{"funcao":"_fold","entrada":{"text":"Abre o YouTube e pesquisa lo-fi"},"saida":"abre o youtube e pesquisa lo-fi"}
+{"funcao":"_fold","entrada":{"text":"Bloco de Notas"},"saida":"bloco de notas"}
+{"funcao":"_fold","entrada":{"text":"Brave"},"saida":"brave"}
+{"funcao":"_fold","entrada":{"text":"Busca"},"saida":"busca"}
+{"funcao":"_fold","entrada":{"text":"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"},"saida":"caixa de entrada - x@gmail.com - gmail - google chrome"}
+{"funcao":"_fold","entrada":{"text":"Calculadora"},"saida":"calculadora"}
+{"funcao":"_fold","entrada":{"text":"Comprar agora"},"saida":"comprar agora"}
+{"funcao":"_fold","entrada":{"text":"Downloads"},"saida":"downloads"}
+{"funcao":"_fold","entrada":{"text":"Editor do Registro"},"saida":"editor do registro"}
+{"funcao":"_fold","entrada":{"text":"Gmail - Entrada"},"saida":"gmail - entrada"}
+{"funcao":"_fold","entrada":{"text":"Gmail"},"saida":"gmail"}
+{"funcao":"_fold","entrada":{"text":"Google - Brave"},"saida":"google - brave"}
+{"funcao":"_fold","entrada":{"text":"Google Chrome"},"saida":"google chrome"}
+{"funcao":"_fold","entrada":{"text":"Jazz ao vivo"},"saida":"jazz ao vivo"}
+{"funcao":"_fold","entrada":{"text":"Lo-Fi Beats"},"saida":"lo-fi beats"}
+{"funcao":"_fold","entrada":{"text":"Menu"},"saida":"menu"}
+{"funcao":"_fold","entrada":{"text":"Meu correio"},"saida":"meu correio"}
+{"funcao":"_fold","entrada":{"text":"Microsoft Edge"},"saida":"microsoft edge"}
+{"funcao":"_fold","entrada":{"text":"Noclip, abre o youtube pra mim"},"saida":"noclip, abre o youtube pra mim"}
+{"funcao":"_fold","entrada":{"text":"Paint 3D"},"saida":"paint 3d"}
+{"funcao":"_fold","entrada":{"text":"Paint"},"saida":"paint"}
+{"funcao":"_fold","entrada":{"text":"Pesquisar"},"saida":"pesquisar"}
+{"funcao":"_fold","entrada":{"text":"Prompt de Comando"},"saida":"prompt de comando"}
+{"funcao":"_fold","entrada":{"text":"Página - Brave"},"saida":"pagina - brave"}
+{"funcao":"_fold","entrada":{"text":"Página Inicial - Google Chrome"},"saida":"pagina inicial - google chrome"}
+{"funcao":"_fold","entrada":{"text":"Sem título - Bloco de Notas"},"saida":"sem titulo - bloco de notas"}
+{"funcao":"_fold","entrada":{"text":"Spotify Premium"},"saida":"spotify premium"}
+{"funcao":"_fold","entrada":{"text":"Spotify"},"saida":"spotify"}
+{"funcao":"_fold","entrada":{"text":"Video antigo"},"saida":"video antigo"}
+{"funcao":"_fold","entrada":{"text":"Visual Studio Code"},"saida":"visual studio code"}
+{"funcao":"_fold","entrada":{"text":"WhatsApp"},"saida":"whatsapp"}
+{"funcao":"_fold","entrada":{"text":"Windows PowerShell"},"saida":"windows powershell"}
+{"funcao":"_fold","entrada":{"text":"YouTube - Google Chrome"},"saida":"youtube - google chrome"}
+{"funcao":"_fold","entrada":{"text":"YouTube"},"saida":"youtube"}
+{"funcao":"_fold","entrada":{"text":"aba Gmail - Entrada"},"saida":"aba gmail - entrada"}
+{"funcao":"_fold","entrada":{"text":"aba anterior"},"saida":"aba anterior"}
+{"funcao":"_fold","entrada":{"text":"aba de email"},"saida":"aba de email"}
+{"funcao":"_fold","entrada":{"text":"aba do Gmail"},"saida":"aba do gmail"}
+{"funcao":"_fold","entrada":{"text":"aba do banco 123"},"saida":"aba do banco 123"}
+{"funcao":"_fold","entrada":{"text":"abra o Pix"},"saida":"abra o pix"}
+{"funcao":"_fold","entrada":{"text":"abra o menu e envie"},"saida":"abra o menu e envie"}
+{"funcao":"_fold","entrada":{"text":"abra o primeiro resultado"},"saida":"abra o primeiro resultado"}
+{"funcao":"_fold","entrada":{"text":"abre 10 abas"},"saida":"abre 10 abas"}
+{"funcao":"_fold","entrada":{"text":"abre 25 abas"},"saida":"abre 25 abas"}
+{"funcao":"_fold","entrada":{"text":"abre 5 abas"},"saida":"abre 5 abas"}
+{"funcao":"_fold","entrada":{"text":"abre a busca na página"},"saida":"abre a busca na pagina"}
+{"funcao":"_fold","entrada":{"text":"abre a calculadora e abre 10 abas"},"saida":"abre a calculadora e abre 10 abas"}
+{"funcao":"_fold","entrada":{"text":"abre a calculadora"},"saida":"abre a calculadora"}
+{"funcao":"_fold","entrada":{"text":"abre a pasta downloads"},"saida":"abre a pasta downloads"}
+{"funcao":"_fold","entrada":{"text":"abre as opções"},"saida":"abre as opcoes"}
+{"funcao":"_fold","entrada":{"text":"abre configurações e clica no jazz"},"saida":"abre configuracoes e clica no jazz"}
+{"funcao":"_fold","entrada":{"text":"abre configurações"},"saida":"abre configuracoes"}
+{"funcao":"_fold","entrada":{"text":"abre dez guias"},"saida":"abre dez guias"}
+{"funcao":"_fold","entrada":{"text":"abre github.com/x"},"saida":"abre github.com/x"}
+{"funcao":"_fold","entrada":{"text":"abre https://www.exemplo.com.br/a?b=1"},"saida":"abre https://www.exemplo.com.br/a?b=1"}
+{"funcao":"_fold","entrada":{"text":"abre o Bloco de Notas"},"saida":"abre o bloco de notas"}
+{"funcao":"_fold","entrada":{"text":"abre o Gmail e responde"},"saida":"abre o gmail e responde"}
+{"funcao":"_fold","entrada":{"text":"abre o Prompt de Comando"},"saida":"abre o prompt de comando"}
+{"funcao":"_fold","entrada":{"text":"abre o Spotify"},"saida":"abre o spotify"}
+{"funcao":"_fold","entrada":{"text":"abre o WhatsApp"},"saida":"abre o whatsapp"}
+{"funcao":"_fold","entrada":{"text":"abre o YouTube e pesquisa lo-fi e toca o primeiro"},"saida":"abre o youtube e pesquisa lo-fi e toca o primeiro"}
+{"funcao":"_fold","entrada":{"text":"abre o YouTube e pesquisa lo-fi"},"saida":"abre o youtube e pesquisa lo-fi"}
+{"funcao":"_fold","entrada":{"text":"abre o YouTube"},"saida":"abre o youtube"}
+{"funcao":"_fold","entrada":{"text":"abre o YouTube, pesquisa lo-fi e clica no primeiro vídeo"},"saida":"abre o youtube, pesquisa lo-fi e clica no primeiro video"}
+{"funcao":"_fold","entrada":{"text":"abre o YouTube, pesquisa lo-fi e coloca o primeiro vídeo"},"saida":"abre o youtube, pesquisa lo-fi e coloca o primeiro video"}
+{"funcao":"_fold","entrada":{"text":"abre o YouTube, pesquisa lo-fi"},"saida":"abre o youtube, pesquisa lo-fi"}
+{"funcao":"_fold","entrada":{"text":"abre o arquivo relatorio.docx"},"saida":"abre o arquivo relatorio.docx"}
+{"funcao":"_fold","entrada":{"text":"abre o brava e abre 10 abas"},"saida":"abre o brava e abre 10 abas"}
+{"funcao":"_fold","entrada":{"text":"abre o brava"},"saida":"abre o brava"}
+{"funcao":"_fold","entrada":{"text":"abre o chrome"},"saida":"abre o chrome"}
+{"funcao":"_fold","entrada":{"text":"abre o drive"},"saida":"abre o drive"}
+{"funcao":"_fold","entrada":{"text":"abre o e-mail do chefe"},"saida":"abre o e-mail do chefe"}
+{"funcao":"_fold","entrada":{"text":"abre o editor do registro"},"saida":"abre o editor do registro"}
+{"funcao":"_fold","entrada":{"text":"abre o menu e clica no jazz"},"saida":"abre o menu e clica no jazz"}
+{"funcao":"_fold","entrada":{"text":"abre o menu"},"saida":"abre o menu"}
+{"funcao":"_fold","entrada":{"text":"abre o navegador"},"saida":"abre o navegador"}
+{"funcao":"_fold","entrada":{"text":"abre o notas"},"saida":"abre o notas"}
+{"funcao":"_fold","entrada":{"text":"abre o paint"},"saida":"abre o paint"}
+{"funcao":"_fold","entrada":{"text":"abre o powershell"},"saida":"abre o powershell"}
+{"funcao":"_fold","entrada":{"text":"abre o script.py"},"saida":"abre o script.py"}
+{"funcao":"_fold","entrada":{"text":"abre o site mercadolivre.com.br"},"saida":"abre o site mercadolivre.com.br"}
+{"funcao":"_fold","entrada":{"text":"abre o spotify e pesquisa lo-fi"},"saida":"abre o spotify e pesquisa lo-fi"}
+{"funcao":"_fold","entrada":{"text":"abre o video de jazz"},"saida":"abre o video de jazz"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube ai"},"saida":"abre o youtube ai"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube aí por favor"},"saida":"abre o youtube ai por favor"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e depois pesquisa lo-fi"},"saida":"abre o youtube e depois pesquisa lo-fi"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e manda pro joao"},"saida":"abre o youtube e manda pro joao"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e o gmail"},"saida":"abre o youtube e o gmail"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa como ganhar dinheiro no google"},"saida":"abre o youtube e pesquisa como ganhar dinheiro no google"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa gatos e cachorros"},"saida":"abre o youtube e pesquisa gatos e cachorros"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa lo-fi e bota pra tocar"},"saida":"abre o youtube e pesquisa lo-fi e bota pra tocar"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa lo-fi e escolhe o primeiro"},"saida":"abre o youtube e pesquisa lo-fi e escolhe o primeiro"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa lo-fi e manda pro joão"},"saida":"abre o youtube e pesquisa lo-fi e manda pro joao"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa lo-fi, curte o primeiro"},"saida":"abre o youtube e pesquisa lo-fi, curte o primeiro"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa lo-fi, por favor"},"saida":"abre o youtube e pesquisa lo-fi, por favor"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube e pesquisa tutorial de ai"},"saida":"abre o youtube e pesquisa tutorial de ai"}
+{"funcao":"_fold","entrada":{"text":"abre o youtube, depois o gmail"},"saida":"abre o youtube, depois o gmail"}
+{"funcao":"_fold","entrada":{"text":"abre o zap"},"saida":"abre o zap"}
+{"funcao":"_fold","entrada":{"text":"abre relatorio.pdf"},"saida":"abre relatorio.pdf"}
+{"funcao":"_fold","entrada":{"text":"abre spotify e toca rock"},"saida":"abre spotify e toca rock"}
+{"funcao":"_fold","entrada":{"text":"abre spotify"},"saida":"abre spotify"}
+{"funcao":"_fold","entrada":{"text":"abre um site"},"saida":"abre um site"}
+{"funcao":"_fold","entrada":{"text":"abre uma ferramenta"},"saida":"abre uma ferramenta"}
+{"funcao":"_fold","entrada":{"text":"abre uma nova aba"},"saida":"abre uma nova aba"}
+{"funcao":"_fold","entrada":{"text":"acha o botão"},"saida":"acha o botao"}
+{"funcao":"_fold","entrada":{"text":"apaga o arquivo"},"saida":"apaga o arquivo"}
+{"funcao":"_fold","entrada":{"text":"apaga"},"saida":"apaga"}
+{"funcao":"_fold","entrada":{"text":"aperta enter"},"saida":"aperta enter"}
+{"funcao":"_fold","entrada":{"text":"app.py - projeto - Visual Studio Code"},"saida":"app.py - projeto - visual studio code"}
+{"funcao":"_fold","entrada":{"text":"app.py"},"saida":"app.py"}
+{"funcao":"_fold","entrada":{"text":"arquivo relatorio.docx"},"saida":"arquivo relatorio.docx"}
+{"funcao":"_fold","entrada":{"text":"arrasta o arquivo"},"saida":"arrasta o arquivo"}
+{"funcao":"_fold","entrada":{"text":"as opções"},"saida":"as opcoes"}
+{"funcao":"_fold","entrada":{"text":"atualiza a página"},"saida":"atualiza a pagina"}
+{"funcao":"_fold","entrada":{"text":"atualiza"},"saida":"atualiza"}
+{"funcao":"_fold","entrada":{"text":"avança no formulário"},"saida":"avanca no formulario"}
+{"funcao":"_fold","entrada":{"text":"brava e abre 10 abas"},"saida":"brava e abre 10 abas"}
+{"funcao":"_fold","entrada":{"text":"brava"},"saida":"brava"}
+{"funcao":"_fold","entrada":{"text":"busca fone bluetooth na Amazon"},"saida":"busca fone bluetooth na amazon"}
+{"funcao":"_fold","entrada":{"text":"café com leite"},"saida":"cafe com leite"}
+{"funcao":"_fold","entrada":{"text":"calculadora e abre 10 abas"},"saida":"calculadora e abre 10 abas"}
+{"funcao":"_fold","entrada":{"text":"calculadora"},"saida":"calculadora"}
+{"funcao":"_fold","entrada":{"text":"chrome e fecha"},"saida":"chrome e fecha"}
+{"funcao":"_fold","entrada":{"text":"chrome"},"saida":"chrome"}
+{"funcao":"_fold","entrada":{"text":"clica ali"},"saida":"clica ali"}
+{"funcao":"_fold","entrada":{"text":"clica e digita"},"saida":"clica e digita"}
+{"funcao":"_fold","entrada":{"text":"clica em salvar e fecha"},"saida":"clica em salvar e fecha"}
+{"funcao":"_fold","entrada":{"text":"clica no botão"},"saida":"clica no botao"}
+{"funcao":"_fold","entrada":{"text":"clica no canvas"},"saida":"clica no canvas"}
+{"funcao":"_fold","entrada":{"text":"clica no jazz"},"saida":"clica no jazz"}
+{"funcao":"_fold","entrada":{"text":"clica no link"},"saida":"clica no link"}
+{"funcao":"_fold","entrada":{"text":"clica no primeiro vídeo"},"saida":"clica no primeiro video"}
+{"funcao":"_fold","entrada":{"text":"clica"},"saida":"clica"}
+{"funcao":"_fold","entrada":{"text":"clique em Buscar e envie"},"saida":"clique em buscar e envie"}
+{"funcao":"_fold","entrada":{"text":"clique em Pesquisar"},"saida":"clique em pesquisar"}
+{"funcao":"_fold","entrada":{"text":"clique em jazz"},"saida":"clique em jazz"}
+{"funcao":"_fold","entrada":{"text":"clique em pagar"},"saida":"clique em pagar"}
+{"funcao":"_fold","entrada":{"text":"clique no botão Comprar agora"},"saida":"clique no botao comprar agora"}
+{"funcao":"_fold","entrada":{"text":"clique no botão"},"saida":"clique no botao"}
+{"funcao":"_fold","entrada":{"text":"clique no jazz"},"saida":"clique no jazz"}
+{"funcao":"_fold","entrada":{"text":"clique no link Jazz ao vivo"},"saida":"clique no link jazz ao vivo"}
+{"funcao":"_fold","entrada":{"text":"clique no menu e depois clique no jazz"},"saida":"clique no menu e depois clique no jazz"}
+{"funcao":"_fold","entrada":{"text":"clique no menu"},"saida":"clique no menu"}
+{"funcao":"_fold","entrada":{"text":"cola e abre"},"saida":"cola e abre"}
+{"funcao":"_fold","entrada":{"text":"coloca o primeiro vídeo"},"saida":"coloca o primeiro video"}
+{"funcao":"_fold","entrada":{"text":"como apagar fotos"},"saida":"como apagar fotos"}
+{"funcao":"_fold","entrada":{"text":"como baixar e instalar python"},"saida":"como baixar e instalar python"}
+{"funcao":"_fold","entrada":{"text":"confere o formulário"},"saida":"confere o formulario"}
+{"funcao":"_fold","entrada":{"text":"desce a página"},"saida":"desce a pagina"}
+{"funcao":"_fold","entrada":{"text":"desce"},"saida":"desce"}
+{"funcao":"_fold","entrada":{"text":"digita no chrome"},"saida":"digita no chrome"}
+{"funcao":"_fold","entrada":{"text":"digita x"},"saida":"digita x"}
+{"funcao":"_fold","entrada":{"text":"digite \"João\" no campo de busca e clique em Pesquisar"},"saida":"digite \"joao\" no campo de busca e clique em pesquisar"}
+{"funcao":"_fold","entrada":{"text":"digite \"João\" no campo de busca"},"saida":"digite \"joao\" no campo de busca"}
+{"funcao":"_fold","entrada":{"text":"drive"},"saida":"drive"}
+{"funcao":"_fold","entrada":{"text":"e-mail do chefe"},"saida":"e-mail do chefe"}
+{"funcao":"_fold","entrada":{"text":"editor do registro"},"saida":"editor do registro"}
+{"funcao":"_fold","entrada":{"text":"envia"},"saida":"envia"}
+{"funcao":"_fold","entrada":{"text":"escreve olá mundo no bloco de notas"},"saida":"escreve ola mundo no bloco de notas"}
+{"funcao":"_fold","entrada":{"text":"espera a partida"},"saida":"espera a partida"}
+{"funcao":"_fold","entrada":{"text":"espera longa"},"saida":"espera longa"}
+{"funcao":"_fold","entrada":{"text":"espera responderem"},"saida":"espera responderem"}
+{"funcao":"_fold","entrada":{"text":"espera"},"saida":"espera"}
+{"funcao":"_fold","entrada":{"text":"exclui o item"},"saida":"exclui o item"}
+{"funcao":"_fold","entrada":{"text":"explorador"},"saida":"explorador"}
+{"funcao":"_fold","entrada":{"text":"faz algo complexo"},"saida":"faz algo complexo"}
+{"funcao":"_fold","entrada":{"text":"faz isso"},"saida":"faz isso"}
+{"funcao":"_fold","entrada":{"text":"faz login no site"},"saida":"faz login no site"}
+{"funcao":"_fold","entrada":{"text":"faz login"},"saida":"faz login"}
+{"funcao":"_fold","entrada":{"text":"fecha a aba"},"saida":"fecha a aba"}
+{"funcao":"_fold","entrada":{"text":"fecha o chrome"},"saida":"fecha o chrome"}
+{"funcao":"_fold","entrada":{"text":"fica de olho até eu mandar parar"},"saida":"fica de olho ate eu mandar parar"}
+{"funcao":"_fold","entrada":{"text":"finaliza compra"},"saida":"finaliza compra"}
+{"funcao":"_fold","entrada":{"text":"fone bluetooth"},"saida":"fone bluetooth"}
+{"funcao":"_fold","entrada":{"text":"gatos e cachorros"},"saida":"gatos e cachorros"}
+{"funcao":"_fold","entrada":{"text":"gatos"},"saida":"gatos"}
+{"funcao":"_fold","entrada":{"text":"gatos, cachorros"},"saida":"gatos, cachorros"}
+{"funcao":"_fold","entrada":{"text":"github.com/x"},"saida":"github.com/x"}
+{"funcao":"_fold","entrada":{"text":"gmail"},"saida":"gmail"}
+{"funcao":"_fold","entrada":{"text":"https://www.exemplo.com.br/a?b=1"},"saida":"https://www.exemplo.com.br/a?b=1"}
+{"funcao":"_fold","entrada":{"text":"joga gartic e chuta as palavras"},"saida":"joga gartic e chuta as palavras"}
+{"funcao":"_fold","entrada":{"text":"já carregou"},"saida":"ja carregou"}
+{"funcao":"_fold","entrada":{"text":"leia o detalhe"},"saida":"leia o detalhe"}
+{"funcao":"_fold","entrada":{"text":"limpa"},"saida":"limpa"}
+{"funcao":"_fold","entrada":{"text":"lo-fi - YouTube"},"saida":"lo-fi - youtube"}
+{"funcao":"_fold","entrada":{"text":"lo-fi e bota pra tocar"},"saida":"lo-fi e bota pra tocar"}
+{"funcao":"_fold","entrada":{"text":"lo-fi e coloca em tela cheia"},"saida":"lo-fi e coloca em tela cheia"}
+{"funcao":"_fold","entrada":{"text":"lo-fi"},"saida":"lo-fi"}
+{"funcao":"_fold","entrada":{"text":"manda oi 20 vezes no chat do jogo"},"saida":"manda oi 20 vezes no chat do jogo"}
+{"funcao":"_fold","entrada":{"text":"manda oi 5 vezes no chat do jogo"},"saida":"manda oi 5 vezes no chat do jogo"}
+{"funcao":"_fold","entrada":{"text":"manda oi no whatsapp"},"saida":"manda oi no whatsapp"}
+{"funcao":"_fold","entrada":{"text":"manda oi pro João no WhatsApp"},"saida":"manda oi pro joao no whatsapp"}
+{"funcao":"_fold","entrada":{"text":"mande o arquivo"},"saida":"mande o arquivo"}
+{"funcao":"_fold","entrada":{"text":"menu"},"saida":"menu"}
+{"funcao":"_fold","entrada":{"text":"mercadolivre.com.br"},"saida":"mercadolivre.com.br"}
+{"funcao":"_fold","entrada":{"text":"mexe no editor"},"saida":"mexe no editor"}
+{"funcao":"_fold","entrada":{"text":"muda chave no registro"},"saida":"muda chave no registro"}
+{"funcao":"_fold","entrada":{"text":"muda de janela e faz algo"},"saida":"muda de janela e faz algo"}
+{"funcao":"_fold","entrada":{"text":"muda pra janela do gmail"},"saida":"muda pra janela do gmail"}
+{"funcao":"_fold","entrada":{"text":"notas"},"saida":"notas"}
+{"funcao":"_fold","entrada":{"text":"notebook gamer"},"saida":"notebook gamer"}
+{"funcao":"_fold","entrada":{"text":"nova aba"},"saida":"nova aba"}
+{"funcao":"_fold","entrada":{"text":"não abra o primeiro vídeo"},"saida":"nao abra o primeiro video"}
+{"funcao":"_fold","entrada":{"text":"não abre o brave e abre 10 abas"},"saida":"nao abre o brave e abre 10 abas"}
+{"funcao":"_fold","entrada":{"text":"não abre o youtube"},"saida":"nao abre o youtube"}
+{"funcao":"_fold","entrada":{"text":"não clique em Buscar"},"saida":"nao clique em buscar"}
+{"funcao":"_fold","entrada":{"text":"não feche a aba"},"saida":"nao feche a aba"}
+{"funcao":"_fold","entrada":{"text":"o preço do iphone"},"saida":"o preco do iphone"}
+{"funcao":"_fold","entrada":{"text":"o que é python"},"saida":"o que e python"}
+{"funcao":"_fold","entrada":{"text":"olha a tela"},"saida":"olha a tela"}
+{"funcao":"_fold","entrada":{"text":"onde fica o jazz"},"saida":"onde fica o jazz"}
+{"funcao":"_fold","entrada":{"text":"organiza tudo isso"},"saida":"organiza tudo isso"}
+{"funcao":"_fold","entrada":{"text":"paint"},"saida":"paint"}
+{"funcao":"_fold","entrada":{"text":"passe pra guia seguinte"},"saida":"passe pra guia seguinte"}
+{"funcao":"_fold","entrada":{"text":"pasta downloads"},"saida":"pasta downloads"}
+{"funcao":"_fold","entrada":{"text":"pausa o vídeo aí no meio"},"saida":"pausa o video ai no meio"}
+{"funcao":"_fold","entrada":{"text":"pesquisa X e envia"},"saida":"pesquisa x e envia"}
+{"funcao":"_fold","entrada":{"text":"pesquisa café com leite no Google"},"saida":"pesquisa cafe com leite no google"}
+{"funcao":"_fold","entrada":{"text":"pesquisa como apagar fotos no google"},"saida":"pesquisa como apagar fotos no google"}
+{"funcao":"_fold","entrada":{"text":"pesquisa como baixar e instalar python no google"},"saida":"pesquisa como baixar e instalar python no google"}
+{"funcao":"_fold","entrada":{"text":"pesquisa gatos e cachorros no youtube"},"saida":"pesquisa gatos e cachorros no youtube"}
+{"funcao":"_fold","entrada":{"text":"pesquisa gatos no youtube"},"saida":"pesquisa gatos no youtube"}
+{"funcao":"_fold","entrada":{"text":"pesquisa gatos, cachorros no youtube"},"saida":"pesquisa gatos, cachorros no youtube"}
+{"funcao":"_fold","entrada":{"text":"pesquisa lo-fi e bota pra tocar no youtube"},"saida":"pesquisa lo-fi e bota pra tocar no youtube"}
+{"funcao":"_fold","entrada":{"text":"pesquisa lo-fi e coloca em tela cheia no youtube"},"saida":"pesquisa lo-fi e coloca em tela cheia no youtube"}
+{"funcao":"_fold","entrada":{"text":"pesquisa lo-fi"},"saida":"pesquisa lo-fi"}
+{"funcao":"_fold","entrada":{"text":"pesquisa no google como vender no mercado livre"},"saida":"pesquisa no google como vender no mercado livre"}
+{"funcao":"_fold","entrada":{"text":"pesquisa no google o que é python"},"saida":"pesquisa no google o que e python"}
+{"funcao":"_fold","entrada":{"text":"pesquisa no youtube lo-fi e dá like"},"saida":"pesquisa no youtube lo-fi e da like"}
+{"funcao":"_fold","entrada":{"text":"pesquisa no youtube por AI"},"saida":"pesquisa no youtube por ai"}
+{"funcao":"_fold","entrada":{"text":"pesquisa no youtube por Lo-Fi Beats"},"saida":"pesquisa no youtube por lo-fi beats"}
+{"funcao":"_fold","entrada":{"text":"pesquisa o preço do iphone no mercado livre e me manda no whatsapp"},"saida":"pesquisa o preco do iphone no mercado livre e me manda no whatsapp"}
+{"funcao":"_fold","entrada":{"text":"pesquisa tom e jerry no youtube"},"saida":"pesquisa tom e jerry no youtube"}
+{"funcao":"_fold","entrada":{"text":"pesquisa x no Google"},"saida":"pesquisa x no google"}
+{"funcao":"_fold","entrada":{"text":"powershell"},"saida":"powershell"}
+{"funcao":"_fold","entrada":{"text":"primeiro resultado"},"saida":"primeiro resultado"}
+{"funcao":"_fold","entrada":{"text":"procura notebook gamer no Mercado Livre"},"saida":"procura notebook gamer no mercado livre"}
+{"funcao":"_fold","entrada":{"text":"próxima aba"},"saida":"proxima aba"}
+{"funcao":"_fold","entrada":{"text":"próxima página"},"saida":"proxima pagina"}
+{"funcao":"_fold","entrada":{"text":"põe Djavan pra tocar"},"saida":"poe djavan pra tocar"}
+{"funcao":"_fold","entrada":{"text":"qual a janela ativa"},"saida":"qual a janela ativa"}
+{"funcao":"_fold","entrada":{"text":"qual o resultado"},"saida":"qual o resultado"}
+{"funcao":"_fold","entrada":{"text":"relatorio.pdf"},"saida":"relatorio.pdf"}
+{"funcao":"_fold","entrada":{"text":"resuma esta página"},"saida":"resuma esta pagina"}
+{"funcao":"_fold","entrada":{"text":"rola a página"},"saida":"rola a pagina"}
+{"funcao":"_fold","entrada":{"text":"rola para baixo"},"saida":"rola para baixo"}
+{"funcao":"_fold","entrada":{"text":"rola para cima"},"saida":"rola para cima"}
+{"funcao":"_fold","entrada":{"text":"rola pra baixo"},"saida":"rola pra baixo"}
+{"funcao":"_fold","entrada":{"text":"salva o documento"},"saida":"salva o documento"}
+{"funcao":"_fold","entrada":{"text":"script.py"},"saida":"script.py"}
+{"funcao":"_fold","entrada":{"text":"se der pesquisa X no Google e mostra o resultado"},"saida":"se der pesquisa x no google e mostra o resultado"}
+{"funcao":"_fold","entrada":{"text":"se der pesquisa X no Google"},"saida":"se der pesquisa x no google"}
+{"funcao":"_fold","entrada":{"text":"senha da página"},"saida":"senha da pagina"}
+{"funcao":"_fold","entrada":{"text":"sobe a tela"},"saida":"sobe a tela"}
+{"funcao":"_fold","entrada":{"text":"spotify e toca rock"},"saida":"spotify e toca rock"}
+{"funcao":"_fold","entrada":{"text":"spotify"},"saida":"spotify"}
+{"funcao":"_fold","entrada":{"text":"tarefa com renovação"},"saida":"tarefa com renovacao"}
+{"funcao":"_fold","entrada":{"text":"tarefa demorada"},"saida":"tarefa demorada"}
+{"funcao":"_fold","entrada":{"text":"tarefa longa"},"saida":"tarefa longa"}
+{"funcao":"_fold","entrada":{"text":"toca rock"},"saida":"toca rock"}
+{"funcao":"_fold","entrada":{"text":"tom e jerry"},"saida":"tom e jerry"}
+{"funcao":"_fold","entrada":{"text":"toque o primeiro vídeo"},"saida":"toque o primeiro video"}
+{"funcao":"_fold","entrada":{"text":"tutorial de ai"},"saida":"tutorial de ai"}
+{"funcao":"_fold","entrada":{"text":"um site"},"saida":"um site"}
+{"funcao":"_fold","entrada":{"text":"uma ferramenta"},"saida":"uma ferramenta"}
+{"funcao":"_fold","entrada":{"text":"vai ao fim da página"},"saida":"vai ao fim da pagina"}
+{"funcao":"_fold","entrada":{"text":"vai ao topo da página"},"saida":"vai ao topo da pagina"}
+{"funcao":"_fold","entrada":{"text":"vai para o youtube"},"saida":"vai para o youtube"}
+{"funcao":"_fold","entrada":{"text":"vai pra aba 3"},"saida":"vai pra aba 3"}
+{"funcao":"_fold","entrada":{"text":"vai pra aba Gmail - Entrada"},"saida":"vai pra aba gmail - entrada"}
+{"funcao":"_fold","entrada":{"text":"vai pra aba de email"},"saida":"vai pra aba de email"}
+{"funcao":"_fold","entrada":{"text":"vai pra aba do Gmail"},"saida":"vai pra aba do gmail"}
+{"funcao":"_fold","entrada":{"text":"vai pra janela do chrome e fecha"},"saida":"vai pra janela do chrome e fecha"}
+{"funcao":"_fold","entrada":{"text":"vai pra janela do explorador"},"saida":"vai pra janela do explorador"}
+{"funcao":"_fold","entrada":{"text":"vai pra janela do vs code"},"saida":"vai pra janela do vs code"}
+{"funcao":"_fold","entrada":{"text":"vai pra próxima aba"},"saida":"vai pra proxima aba"}
+{"funcao":"_fold","entrada":{"text":"video de jazz"},"saida":"video de jazz"}
+{"funcao":"_fold","entrada":{"text":"você pode abrir o youtube"},"saida":"voce pode abrir o youtube"}
+{"funcao":"_fold","entrada":{"text":"volta"},"saida":"volta"}
+{"funcao":"_fold","entrada":{"text":"vs code"},"saida":"vs code"}
+{"funcao":"_fold","entrada":{"text":"x"},"saida":"x"}
+{"funcao":"_fold","entrada":{"text":"youtube ai"},"saida":"youtube ai"}
+{"funcao":"_fold","entrada":{"text":"youtube e depois pesquisa lo-fi"},"saida":"youtube e depois pesquisa lo-fi"}
+{"funcao":"_fold","entrada":{"text":"youtube e manda pro joao"},"saida":"youtube e manda pro joao"}
+{"funcao":"_fold","entrada":{"text":"youtube e o gmail"},"saida":"youtube e o gmail"}
+{"funcao":"_fold","entrada":{"text":"youtube"},"saida":"youtube"}
+{"funcao":"_fold","entrada":{"text":"youtube, depois o gmail"},"saida":"youtube, depois o gmail"}
+{"funcao":"_fold","entrada":{"text":"zap"},"saida":"zap"}
+{"funcao":"_fold","entrada":{"text":"última aba"},"saida":"ultima aba"}
+{"funcao":"_key","entrada":{"name":"Bloco de Notas"},"saida":"bloco de notas"}
+{"funcao":"_key","entrada":{"name":"Brave"},"saida":"brave"}
+{"funcao":"_key","entrada":{"name":"Busca"},"saida":"busca"}
+{"funcao":"_key","entrada":{"name":"Caixa de entrada - x@gmail.com - Gmail - Google Chrome"},"saida":"caixa de entrada - x@gmail.com - gmail - google chrome"}
+{"funcao":"_key","entrada":{"name":"Calculadora"},"saida":"calculadora"}
+{"funcao":"_key","entrada":{"name":"Comprar agora"},"saida":"comprar agora"}
+{"funcao":"_key","entrada":{"name":"Downloads"},"saida":"downloads"}
+{"funcao":"_key","entrada":{"name":"Editor do Registro"},"saida":"editor do registro"}
+{"funcao":"_key","entrada":{"name":"Gmail - Entrada"},"saida":"gmail - entrada"}
+{"funcao":"_key","entrada":{"name":"Gmail"},"saida":"gmail"}
+{"funcao":"_key","entrada":{"name":"Google - Brave"},"saida":"google - brave"}
+{"funcao":"_key","entrada":{"name":"Google Chrome"},"saida":"google chrome"}
+{"funcao":"_key","entrada":{"name":"Jazz ao vivo"},"saida":"jazz ao vivo"}
+{"funcao":"_key","entrada":{"name":"Menu"},"saida":"menu"}
+{"funcao":"_key","entrada":{"name":"Meu correio"},"saida":"meu correio"}
+{"funcao":"_key","entrada":{"name":"Microsoft Edge"},"saida":"microsoft edge"}
+{"funcao":"_key","entrada":{"name":"Paint 3D"},"saida":"paint 3d"}
+{"funcao":"_key","entrada":{"name":"Paint"},"saida":"paint"}
+{"funcao":"_key","entrada":{"name":"Pesquisar"},"saida":"pesquisar"}
+{"funcao":"_key","entrada":{"name":"Prompt de Comando"},"saida":"prompt de comando"}
+{"funcao":"_key","entrada":{"name":"Página - Brave"},"saida":"pagina - brave"}
+{"funcao":"_key","entrada":{"name":"Página Inicial - Google Chrome"},"saida":"pagina inicial - google chrome"}
+{"funcao":"_key","entrada":{"name":"Sem título - Bloco de Notas"},"saida":"sem titulo - bloco de notas"}
+{"funcao":"_key","entrada":{"name":"Spotify Premium"},"saida":"spotify premium"}
+{"funcao":"_key","entrada":{"name":"Spotify"},"saida":"spotify"}
+{"funcao":"_key","entrada":{"name":"Video antigo"},"saida":"video antigo"}
+{"funcao":"_key","entrada":{"name":"Visual Studio Code"},"saida":"visual studio code"}
+{"funcao":"_key","entrada":{"name":"WhatsApp"},"saida":"whatsapp"}
+{"funcao":"_key","entrada":{"name":"Windows PowerShell"},"saida":"windows powershell"}
+{"funcao":"_key","entrada":{"name":"YouTube - Google Chrome"},"saida":"youtube - google chrome"}
+{"funcao":"_key","entrada":{"name":"YouTube"},"saida":"youtube"}
+{"funcao":"_key","entrada":{"name":"aba Gmail - Entrada"},"saida":"aba gmail - entrada"}
+{"funcao":"_key","entrada":{"name":"aba de email"},"saida":"aba de email"}
+{"funcao":"_key","entrada":{"name":"aba do Gmail"},"saida":"aba do gmail"}
+{"funcao":"_key","entrada":{"name":"app.py - projeto - Visual Studio Code"},"saida":"app.py - projeto - visual studio code"}
+{"funcao":"_key","entrada":{"name":"app.py"},"saida":"app.py"}
+{"funcao":"_key","entrada":{"name":"arquivo relatorio.docx"},"saida":"arquivo relatorio.docx"}
+{"funcao":"_key","entrada":{"name":"as opções"},"saida":"as opcoes"}
+{"funcao":"_key","entrada":{"name":"brava e abre 10 abas"},"saida":"brava e abre 10 abas"}
+{"funcao":"_key","entrada":{"name":"brava"},"saida":"brava"}
+{"funcao":"_key","entrada":{"name":"calculadora e abre 10 abas"},"saida":"calculadora e abre 10 abas"}
+{"funcao":"_key","entrada":{"name":"calculadora"},"saida":"calculadora"}
+{"funcao":"_key","entrada":{"name":"chrome e fecha"},"saida":"chrome e fecha"}
+{"funcao":"_key","entrada":{"name":"chrome"},"saida":"chrome"}
+{"funcao":"_key","entrada":{"name":"drive"},"saida":"drive"}
+{"funcao":"_key","entrada":{"name":"e-mail do chefe"},"saida":"e-mail do chefe"}
+{"funcao":"_key","entrada":{"name":"editor do registro"},"saida":"editor do registro"}
+{"funcao":"_key","entrada":{"name":"explorador"},"saida":"explorador"}
+{"funcao":"_key","entrada":{"name":"github.com/x"},"saida":"github.com/x"}
+{"funcao":"_key","entrada":{"name":"gmail"},"saida":"gmail"}
+{"funcao":"_key","entrada":{"name":"https://www.exemplo.com.br/a?b=1"},"saida":"https://www.exemplo.com.br/a?b=1"}
+{"funcao":"_key","entrada":{"name":"lo-fi - YouTube"},"saida":"lo-fi - youtube"}
+{"funcao":"_key","entrada":{"name":"lo-fi"},"saida":"lo-fi"}
+{"funcao":"_key","entrada":{"name":"menu"},"saida":"menu"}
+{"funcao":"_key","entrada":{"name":"mercadolivre.com.br"},"saida":"mercadolivre.com.br"}
+{"funcao":"_key","entrada":{"name":"notas"},"saida":"notas"}
+{"funcao":"_key","entrada":{"name":"paint"},"saida":"paint"}
+{"funcao":"_key","entrada":{"name":"pasta downloads"},"saida":"pasta downloads"}
+{"funcao":"_key","entrada":{"name":"powershell"},"saida":"powershell"}
+{"funcao":"_key","entrada":{"name":"primeiro resultado"},"saida":"primeiro resultado"}
+{"funcao":"_key","entrada":{"name":"relatorio.pdf"},"saida":"relatorio.pdf"}
+{"funcao":"_key","entrada":{"name":"script.py"},"saida":"script.py"}
+{"funcao":"_key","entrada":{"name":"spotify e toca rock"},"saida":"spotify e toca rock"}
+{"funcao":"_key","entrada":{"name":"spotify"},"saida":"spotify"}
+{"funcao":"_key","entrada":{"name":"um site"},"saida":"um site"}
+{"funcao":"_key","entrada":{"name":"uma ferramenta"},"saida":"uma ferramenta"}
+{"funcao":"_key","entrada":{"name":"video de jazz"},"saida":"video de jazz"}
+{"funcao":"_key","entrada":{"name":"vs code"},"saida":"vs code"}
+{"funcao":"_key","entrada":{"name":"youtube ai"},"saida":"youtube ai"}
+{"funcao":"_key","entrada":{"name":"youtube e depois pesquisa lo-fi"},"saida":"youtube e depois pesquisa lo-fi"}
+{"funcao":"_key","entrada":{"name":"youtube e manda pro joao"},"saida":"youtube e manda pro joao"}
+{"funcao":"_key","entrada":{"name":"youtube e o gmail"},"saida":"youtube e o gmail"}
+{"funcao":"_key","entrada":{"name":"youtube"},"saida":"youtube"}
+{"funcao":"_key","entrada":{"name":"youtube, depois o gmail"},"saida":"youtube, depois o gmail"}
+{"funcao":"_key","entrada":{"name":"zap"},"saida":"zap"}

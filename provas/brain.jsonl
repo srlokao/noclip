@@ -1,0 +1,546 @@
+{"funcao":"parse_plan","entrada":{"raw":"Claro!\n```json\n{\"frame_id\":\"u\",\"action\":\"click\",\"x\":1,\"y\":2,\"confianca\":0.9}\n```\nPronto.","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"click","x":1,"y":2,"reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"não é json","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"O agente não retornou uma proposta JSON válida. Nenhuma ação foi enviada."}}
+{"funcao":"parse_plan","entrada":{"raw":"sem json","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"O agente não retornou uma proposta JSON válida. Nenhuma ação foi enviada."}}
+{"funcao":"parse_plan","entrada":{"raw":"veja: {\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"r\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"O agente não retornou uma proposta JSON válida. Nenhuma ação foi enviada."}}
+{"funcao":"parse_plan","entrada":{"raw":"veja: {\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"r\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"O agente não retornou uma proposta JSON válida. Nenhuma ação foi enviada."}}
+{"funcao":"parse_plan","entrada":{"raw":"veja: {\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"r\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"O agente não retornou uma proposta JSON válida. Nenhuma ação foi enviada."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"action\":\"done\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"A proposta não corresponde à captura atual. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"ask\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"ask","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"ask\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"ask","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"ask\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"saida":{"action":"ask","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"ask\", \"reason\": \"Passo\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"ask","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"element_id\": 3, \"x\": 1, \"y\": 1}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"click","element_id":3,"reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1, \"effect\": \"send\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"click","x":1,"y":1,"effect":"send","reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1, \"reason\": \"r\", \"effect\": \"send\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1, \"reason\": \"r\", \"effect\": \"send\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1, \"reason\": \"r\", \"effect\": \"send\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1, \"reason\": \"r\", \"extra\": 1}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1, \"reason\": \"r\", \"extra\": 1}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1, \"reason\": \"r\", \"extra\": 1}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 1}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"click","x":1,"y":2,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"click","x":1,"y":2,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"No modo Mostrar não é permitido executar ações físicas."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"click","x":1,"y":2,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": 1001, \"y\": 1}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"click\", \"x\": \"10\", \"y\": 1}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"done\", \"effect\": \"boom\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"done","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"done","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"saida":{"action":"done","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"Passo\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"done","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"Pronto.\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"done","reason":"Pronto."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"a\\nb\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"done","reason":"a b"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"fly\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 0}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 1, \"reason\": \"Indo para Google Chrome\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":1,"reason":"Indo para Google Chrome"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 1, \"reason\": \"Indo para a janela do gmail\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":1,"reason":"Indo para a janela do gmail"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 2, \"reason\": \"Indo para Bloco de Notas\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":2,"reason":"Indo para Bloco de Notas"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 2}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":2,"reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 3, \"reason\": \"Indo para Spotify\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":3,"reason":"Indo para Spotify"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 4, \"reason\": \"Indo para a janela do vs code\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":4,"reason":"Indo para a janela do vs code"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"focus_window\", \"window_id\": 5, \"reason\": \"Indo para a janela do youtube\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":5,"reason":"Indo para a janela do youtube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"highlight\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"highlight","x":1,"y":2,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"highlight\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"highlight","x":1,"y":2,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"highlight\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"saida":{"action":"highlight","x":1,"y":2,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"highlight\", \"x\": 1, \"y\": 2, \"reason\": \"Passo\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"No treino só é permitido simular um clique."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"hotkey\", \"keys\": \"alt+left\", \"reason\": \"Voltando uma página\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hotkey","keys":"alt+left","reason":"Voltando uma página"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"hotkey\", \"keys\": \"ctrl+r\", \"reason\": \"Atualizando a página\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hotkey","keys":"ctrl+r","reason":"Atualizando a página"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"hotkey\", \"keys\": \"ctrl+shift+tab\", \"reason\": \"Voltando para a aba anterior\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hotkey","keys":"ctrl+shift+tab","reason":"Voltando para a aba anterior"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"hotkey\", \"keys\": \"ctrl+t\", \"reason\": \"Abrindo uma nova aba\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo uma nova aba"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"hotkey\", \"keys\": \"ctrl+tab\", \"reason\": \"Indo para a próxima aba\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hotkey","keys":"ctrl+tab","reason":"Indo para a próxima aba"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"hotkey\", \"keys\": \"ctrl+w\", \"reason\": \"Fechando a aba\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hotkey","keys":"ctrl+w","reason":"Fechando a aba"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"hotkey\", \"keys\": \"win+r\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"key\", \"key\": \"enter\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"key","key":"enter","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"key\", \"key\": \"enter\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"key","key":"enter","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"key\", \"key\": \"enter\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"No modo Mostrar não é permitido executar ações físicas."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"key\", \"key\": \"enter\", \"reason\": \"Passo\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"No treino só é permitido simular um clique."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"key\", \"key\": \"win\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Bloco de Notas\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_app","name":"Bloco de Notas","reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Calculadora\", \"reason\": \"Abrindo Calculadora\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_app","name":"Calculadora","reason":"Abrindo Calculadora"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Editor do Registro\", \"reason\": \"Abrindo Editor do Registro\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_app","name":"Editor do Registro","reason":"Abrindo Editor do Registro"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Paint\", \"reason\": \"Abrindo Paint\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_app","name":"Paint","reason":"Abrindo Paint"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Paint\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_app","name":"Paint","reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Paint\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Paint\", \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"Paint\", \"reason\": \"Passo\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"WhatsApp\", \"reason\": \"Abrindo WhatsApp\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_app","name":"WhatsApp","reason":"Abrindo WhatsApp"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_app\", \"name\": \"\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"file:///c:/x\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Endereço inválido: use um link http ou https sem senha."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://a b.com\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Endereço inválido: use um link http ou https sem senha."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://a.com\", \"reason\": \"r\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://a.com\", \"reason\": \"r\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://a.com\", \"reason\": \"r\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://github.com/x\", \"reason\": \"Abrindo github.com\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://github.com/x","reason":"Abrindo github.com"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://lista.mercadolivre.com.br/notebook-gamer\", \"reason\": \"Pesquisando notebook gamer no Mercado Livre\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://lista.mercadolivre.com.br/notebook-gamer","reason":"Pesquisando notebook gamer no Mercado Livre"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://mercadolivre.com.br\", \"reason\": \"Abrindo mercadolivre.com.br\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://mercadolivre.com.br","reason":"Abrindo mercadolivre.com.br"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://user:senha@site.com\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Endereço inválido: use um link http ou https sem senha."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.amazon.com.br/s?k=fone+bluetooth\", \"reason\": \"Pesquisando fone bluetooth na Amazon\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.amazon.com.br/s?k=fone+bluetooth","reason":"Pesquisando fone bluetooth na Amazon"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.exemplo.com.br/a?b=1\", \"reason\": \"Abrindo www.exemplo.com.br\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.exemplo.com.br/a?b=1","reason":"Abrindo www.exemplo.com.br"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.google.com/search?q=caf%C3%A9+com+leite\", \"reason\": \"Pesquisando café com leite no Google\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.google.com/search?q=caf%C3%A9+com+leite","reason":"Pesquisando café com leite no Google"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.google.com/search?q=como+apagar+fotos\", \"reason\": \"Pesquisando como apagar fotos no Google\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.google.com/search?q=como+apagar+fotos","reason":"Pesquisando como apagar fotos no Google"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.google.com/search?q=como+baixar+e+instalar+python\", \"reason\": \"Pesquisando como baixar e instalar python no Google\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.google.com/search?q=como+baixar+e+instalar+python","reason":"Pesquisando como baixar e instalar python no Google"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.google.com/search?q=o+que+%C3%A9+python\", \"reason\": \"Pesquisando o que é python no Google\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.google.com/search?q=o+que+%C3%A9+python","reason":"Pesquisando o que é python no Google"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.youtube.com/results?search_query=AI\", \"reason\": \"Pesquisando AI no YouTube\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com/results?search_query=AI","reason":"Pesquisando AI no YouTube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.youtube.com/results?search_query=Lo-Fi+Beats\", \"reason\": \"Pesquisando Lo-Fi Beats no YouTube\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com/results?search_query=Lo-Fi+Beats","reason":"Pesquisando Lo-Fi Beats no YouTube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.youtube.com/results?search_query=lo-fi\", \"reason\": \"Pesquisando lo-fi no YouTube\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":"Pesquisando lo-fi no YouTube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.youtube.com/results?search_query=lo-fi\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.youtube.com/results?search_query=tom+e+jerry\", \"reason\": \"Pesquisando tom e jerry no YouTube\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com/results?search_query=tom+e+jerry","reason":"Pesquisando tom e jerry no YouTube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.youtube.com/results?search_query=tutorial+de+ai\", \"reason\": \"Pesquisando tutorial de ai no YouTube\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com/results?search_query=tutorial+de+ai","reason":"Pesquisando tutorial de ai no YouTube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"https://www.youtube.com\", \"reason\": \"Abrindo YouTube\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"open_url\", \"url\": \"javascript:alert(1)\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Endereço inválido: use um link http ou https sem senha."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"scroll\", \"x\": 500, \"y\": 500, \"amount\": -3, \"reason\": \"Rolando para baixo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"scroll","x":500,"y":500,"amount":-3,"reason":"Rolando para baixo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"scroll\", \"x\": 500, \"y\": 500, \"amount\": 3, \"reason\": \"Rolando para cima\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"scroll","x":500,"y":500,"amount":3,"reason":"Rolando para cima"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"switch_tab\", \"tab_id\": 7}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"switch_tab","tab_id":7,"reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"switch_tab\", \"tab_id\": true}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"a\\nb\", \"reason\": \"r\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"a\\nb\", \"reason\": \"r\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"a\\nb\", \"reason\": \"r\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"a\\r\\nb\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"type","text":"a\nb","reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"a\\tb\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"type","text":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"linha 1\\nlinha 2\", \"submit\": true, \"clear\": false}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"type","text":"linha 1\nlinha 2","submit":true,"clear":false,"reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"type\", \"text\": \"x\", \"submit\": \"yes\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"wait\", \"ms\": 3001}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"wait\", \"ms\": 50}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"wait\", \"ms\": 800}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"wait","ms":800,"reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"zoom\", \"x1\": 0, \"y1\": 0, \"x2\": 500, \"y2\": 500, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"zoom","x1":0,"y1":0,"x2":500,"y2":500,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"zoom\", \"x1\": 0, \"y1\": 0, \"x2\": 500, \"y2\": 500, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"manual"},"saida":{"action":"zoom","x1":0,"y1":0,"x2":500,"y2":500,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"zoom\", \"x1\": 0, \"y1\": 0, \"x2\": 500, \"y2\": 500, \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"mostrar"},"saida":{"action":"zoom","x1":0,"y1":0,"x2":500,"y2":500,"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"action\": \"zoom\", \"x1\": 0, \"y1\": 0, \"x2\": 500, \"y2\": 500, \"reason\": \"Passo\"}","uid":"u","training":true,"allow_batch":false,"max_batch":3,"mode":"manual"},"erro":{"tipo":"ValueError","mensagem":"No treino só é permitido simular um clique."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": []}","uid":"u","training":false,"allow_batch":true,"max_batch":5,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"expect\": 3}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"expect\": \"changed\"}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"saida":{"action":"steps","steps":[{"reason":"Passo","action":"click","x":1,"y":1,"expect":"changed"},{"reason":"Passo","action":"done"}],"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"expect\": \"navigated\"}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"saida":{"action":"steps","steps":[{"reason":"Passo","action":"click","x":1,"y":1,"expect":"navigated"},{"reason":"Passo","action":"done"}],"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"expect\": \"none\"}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"saida":{"action":"steps","steps":[{"reason":"Passo","action":"click","x":1,"y":1,"expect":"none"},{"reason":"Passo","action":"done"}],"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"expect\": \"talvez\"}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"target\": \"active_element\"}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"saida":{"action":"steps","steps":[{"reason":"Passo","action":"click","x":1,"y":1,"target":"active_element"},{"reason":"Passo","action":"done"}],"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"target\": \"outro\"}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"target\": \"same_region\"}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"saida":{"action":"steps","steps":[{"reason":"Passo","action":"click","x":1,"y":1,"target":"same_region"},{"reason":"Passo","action":"done"}],"reason":"Passo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"click\", \"x\": 1, \"y\": 1, \"target\": null}, {\"action\": \"done\"}], \"reason\": \"Passo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"done\"}, {\"action\": \"click\", \"x\": 1, \"y\": 1}]}","uid":"u","training":false,"allow_batch":true,"max_batch":5,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"open_app\", \"name\": \"Spotify\"}, {\"action\": \"click\", \"x\": 1, \"y\": 1}, {\"action\": \"done\", \"reason\": \"ok\"}], \"effect\": \"send\", \"reason\": \"Abrindo\"}","uid":"u","training":false,"allow_batch":true,"max_batch":5,"mode":"fazer"},"saida":{"action":"steps","steps":[{"reason":"Abrindo","action":"open_app","name":"Spotify"},{"reason":"Abrindo","action":"click","x":1,"y":1,"effect":"send"},{"reason":"ok","action":"done"}],"reason":"Abrindo"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}]}","uid":"u","training":false,"allow_batch":true,"max_batch":5,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}]}","uid":"u","training":false,"allow_batch":true,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}, {\"action\": \"wait\", \"ms\": 100}]}","uid":"u","training":false,"allow_batch":true,"max_batch":5,"mode":"fazer"},"saida":{"action":"steps","steps":[{"reason":"","action":"wait","ms":100},{"reason":"","action":"wait","ms":100},{"reason":"","action":"wait","ms":100},{"reason":"","action":"wait","ms":100}],"reason":""}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"wait\", \"ms\": 100}]}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Plano em lote não é permitido neste modo."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\": \"u\", \"steps\": [{\"action\": \"zoom\", \"x1\": 0, \"y1\": 0, \"x2\": 5, \"y2\": 5}]}","uid":"u","training":false,"allow_batch":true,"max_batch":5,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Ação inválida. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"ask\",\"reason\":\"Para qual contato envio?\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"ask","reason":"Para qual contato envio?"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"click\",\"element_id\":12,\"reason\":\"Abrindo o menu\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"click","element_id":12,"reason":"Abrindo o menu"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"done\",\"reason\":\"O lo-fi está tocando.\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"done","reason":"O lo-fi está tocando."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"double_click\",\"x\":420,\"y\":310,\"reason\":\"Abrindo a pasta\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"double_click","x":420,"y":310,"reason":"Abrindo a pasta"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"drag\",\"x\":100,\"y\":500,\"to_x\":600,\"to_y\":500,\"reason\":\"Arrastando o item\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"drag","x":100,"y":500,"to_x":600,"to_y":500,"reason":"Arrastando o item"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"focus_window\",\"window_id\":3,\"reason\":\"Indo para o Chrome\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"focus_window","window_id":3,"reason":"Indo para o Chrome"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"hotkey\",\"keys\":\"ctrl+l\",\"reason\":\"Selecionando o endereço\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hotkey","keys":"ctrl+l","reason":"Selecionando o endereço"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"hover\",\"x\":500,\"y\":90,\"reason\":\"Mostrando o submenu\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"hover","x":500,"y":90,"reason":"Mostrando o submenu"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"key\",\"key\":\"escape\",\"reason\":\"Fechando o aviso\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"key","key":"escape","reason":"Fechando o aviso"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"open_app\",\"name\":\"Spotify\",\"reason\":\"Abrindo o Spotify\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_app","name":"Spotify","reason":"Abrindo o Spotify"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"open_url\",\"url\":\"https://www.youtube.com/results?search_query=lo-fi\",\"reason\":\"Pesquisando no YouTube\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":"Pesquisando no YouTube"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"right_click\",\"element_id\":7,\"reason\":\"Abrindo as opções\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"right_click","element_id":7,"reason":"Abrindo as opções"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"scroll\",\"x\":500,\"y\":600,\"amount\":-3,\"reason\":\"Rolando a página\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"scroll","x":500,"y":600,"amount":-3,"reason":"Rolando a página"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"switch_tab\",\"tab_id\":5,\"reason\":\"Abrindo a aba do Gmail\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"switch_tab","tab_id":5,"reason":"Abrindo a aba do Gmail"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"type\",\"text\":\"lo-fi\",\"clear\":true,\"submit\":true,\"reason\":\"Pesquisando lo-fi\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"type","text":"lo-fi","clear":true,"submit":true,"reason":"Pesquisando lo-fi"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"wait\",\"ms\":800,\"reason\":\"Esperando carregar\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"wait","ms":800,"reason":"Esperando carregar"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"ID\",\"action\":\"zoom\",\"x1\":0,\"y1\":0,\"x2\":500,\"y2\":400,\"reason\":\"Olhando de perto\"}","uid":"ID","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"zoom","x1":0,"y1":0,"x2":500,"y2":400,"reason":"Olhando de perto"}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"outro\",\"action\":\"done\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"A proposta não corresponde à captura atual. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"u\",\"action\":\"done\",\"action\":\"ask\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"Chave repetida na proposta."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"u\",\"action\":\"done\",\"reason\":\"Pronto.\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"saida":{"action":"done","reason":"Pronto."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"velho\",\"action\":\"done\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"A proposta não corresponde à captura atual. Nada foi executado."}}
+{"funcao":"parse_plan","entrada":{"raw":"{\"frame_id\":\"velho\",\"action\":\"done\"}{\"frame_id\": \"u\", \"action\": \"done\", \"reason\": \"Pronto.\"}","uid":"u","training":false,"allow_batch":false,"max_batch":3,"mode":"fazer"},"erro":{"tipo":"ValueError","mensagem":"O agente não retornou uma proposta JSON válida. Nenhuma ação foi enviada."}}
+{"funcao":"describe","entrada":{"a":{"action":"click","element_id":2,"reason":"Clicando em Pesquisar"}},"saida":"Clique no elemento #2"}
+{"funcao":"describe","entrada":{"a":{"action":"click","element_id":7,"reason":"Clicando em Jazz ao vivo"}},"saida":"Clique no elemento #7"}
+{"funcao":"describe","entrada":{"a":{"action":"click","x":1,"y":1,"reason":"","effect":"delete"}},"saida":"Clique em (1, 1)"}
+{"funcao":"describe","entrada":{"a":{"action":"click","x":1,"y":1,"reason":""}},"saida":"Clique em (1, 1)"}
+{"funcao":"describe","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Clicando"}},"saida":"Clique em (300, 300)"}
+{"funcao":"describe","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Clicando"}},"saida":"Clique em (500, 500)"}
+{"funcao":"describe","entrada":{"a":{"action":"focus_window","window_id":1,"reason":""}},"saida":"Trazer a janela #1 para a frente"}
+{"funcao":"describe","entrada":{"a":{"action":"focus_window","window_id":2}},"saida":"Trazer a janela #2 para a frente"}
+{"funcao":"describe","entrada":{"a":{"action":"hotkey","keys":"ctrl+tab","reason":"Indo para a próxima aba"}},"saida":"Atalho CTRL+TAB"}
+{"funcao":"describe","entrada":{"a":{"action":"key","key":"enter","reason":""}},"saida":"Tecla ENTER"}
+{"funcao":"describe","entrada":{"a":{"action":"key","key":"tab","reason":""}},"saida":"Tecla TAB"}
+{"funcao":"describe","entrada":{"a":{"action":"open_app","name":"Spotify","reason":""}},"saida":"Abrir o app Spotify"}
+{"funcao":"describe","entrada":{"a":{"action":"open_url","url":"https://example.org","reason":""}},"saida":"Abrir https://example.org"}
+{"funcao":"describe","entrada":{"a":{"action":"open_url","url":"https://github.com/x","reason":""}},"saida":"Abrir https://github.com/x"}
+{"funcao":"describe","entrada":{"a":{"action":"open_url","url":"https://www.google.com/search?q=x","reason":""}},"saida":"Abrir https://www.google.com/search?q=x"}
+{"funcao":"describe","entrada":{"a":{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}},"saida":"Abrir https://www.youtube.com"}
+{"funcao":"describe","entrada":{"a":{"action":"scroll","x":1,"y":1,"amount":-1,"reason":""}},"saida":"Rolar 1 para baixo em (1, 1)"}
+{"funcao":"describe","entrada":{"a":{"action":"switch_tab","tab_id":1,"reason":""}},"saida":"Ir para a aba #1"}
+{"funcao":"describe","entrada":{"a":{"action":"switch_tab","tab_id":7}},"saida":"Ir para a aba #7"}
+{"funcao":"describe","entrada":{"a":{"action":"type","text":"oi","reason":"","clear":true,"submit":true}},"saida":"Digitar \"oi\" no lugar do que há no campo e apertar Enter"}
+{"funcao":"describe","entrada":{"a":{"action":"type","text":"x","reason":""}},"saida":"Digitar \"x\""}
+{"funcao":"describe","entrada":{"a":{"action":"wait","ms":800}},"saida":"Aguardar 0,8 s"}
+{"funcao":"icon_for","entrada":{"a":{"action":"ask"}},"saida":"info"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","element_id":1,"reason":"Selecionando a pesquisa"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","element_id":2,"reason":"Clicando em Pesquisar"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","element_id":3,"reason":"Clicando em Menu"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","element_id":7,"reason":"Clicando em Jazz ao vivo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","element_id":7,"reason":"Clicando em Menu"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":1,"y":1,"reason":"","effect":"delete"}},"saida":"lixeira"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":1,"y":1,"reason":"","effect":"install"}},"saida":"baixar"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":1,"y":1,"reason":"","effect":"none"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":1,"y":1,"reason":"","effect":"pay"}},"saida":"carrinho"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":1,"y":1,"reason":"","effect":"permission"}},"saida":"cadeado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":1,"y":1,"reason":"","effect":"send"}},"saida":"enviar"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":100,"y":200,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":104,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":108,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":112,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":116,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":120,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":124,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":128,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":132,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":136,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":140,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":144,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":148,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":150,"y":200,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":152,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":156,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":160,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":164,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":168,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":172,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":176,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":180,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":184,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":188,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":192,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":196,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":200,"y":200,"reason":"Clicando no ícone"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":200,"y":200,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":200,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":204,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":208,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":212,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":216,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":220,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":224,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":228,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":232,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":236,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":240,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":244,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":248,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":252,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":256,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":260,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":264,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":268,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":272,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":276,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":280,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":284,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":288,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":292,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":296,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Clicando"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Passo 1"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Passo 2"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":304,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":308,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":312,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":316,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":320,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":324,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":328,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":332,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":336,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":340,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":344,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":348,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":352,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":356,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":360,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":364,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":368,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":372,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":376,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":380,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":384,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":388,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":392,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":396,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Clicando 1"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Clicando 2"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Clicando"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Enviando"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":404,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":408,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":412,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":416,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":420,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":424,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":428,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":432,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":436,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":440,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":444,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":448,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":452,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":456,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":460,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":464,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":468,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":472,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":476,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":480,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":484,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":488,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":492,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":496,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Abrindo o menu"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Avançando"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Clicando no botão"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Comprando"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Enviando"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Excluindo item após reobservar"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Pausando"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":500,"y":900,"reason":"Focando o campo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":504,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":508,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":512,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":516,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":520,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":520,"y":500,"reason":"Clicando no ponto novo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":524,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":528,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":532,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":536,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":540,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":544,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":548,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":552,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":556,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":560,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":564,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":568,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":572,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":576,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":580,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":584,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":588,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":592,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":596,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":600,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":600,"y":400,"reason":"Tentando o outro botão"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":604,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":608,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":612,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":616,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click","x":620,"y":300,"reason":"Passo"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"click"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"done"}},"saida":"ok"}
+{"funcao":"icon_for","entrada":{"a":{"action":"double_click"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"drag"}},"saida":"movimento"}
+{"funcao":"icon_for","entrada":{"a":{"action":"focus_window","window_id":1,"reason":"Focando janela"}},"saida":"janela"}
+{"funcao":"icon_for","entrada":{"a":{"action":"focus_window","window_id":2,"reason":"Indo para o Bloco de Notas"}},"saida":"janela"}
+{"funcao":"icon_for","entrada":{"a":{"action":"focus_window","window_id":2}},"saida":"janela"}
+{"funcao":"icon_for","entrada":{"a":{"action":"focus_window","window_id":3,"reason":"Indo para Brave"}},"saida":"janela"}
+{"funcao":"icon_for","entrada":{"a":{"action":"focus_window"}},"saida":"janela"}
+{"funcao":"icon_for","entrada":{"a":{"action":"highlight"}},"saida":"olho"}
+{"funcao":"icon_for","entrada":{"a":{"action":"hotkey","keys":"ctrl+3","reason":"Indo para a aba 3"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"hotkey","keys":"ctrl+t","reason":"Abrindo 10 novas abas"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"hotkey","keys":"ctrl+tab","reason":"Indo para a próxima aba"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"hotkey","keys":"ctrl+v","reason":"Colando"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"hotkey"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"hover"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"key","key":"tab","reason":"Avançando foco"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"key","key":"tab","reason":"Indo para o campo"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"key"}},"saida":"teclado"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_app","name":"Calculadora","reason":"Abrindo Calculadora"}},"saida":"app"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_app","name":"Spotify","reason":""}},"saida":"app"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_app","name":"Spotify","reason":"Abrindo Spotify"}},"saida":"app"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_app"}},"saida":"app"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_url","url":"https://github.com/x","reason":""}},"saida":"globo"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_url","url":"https://www.google.com/search?q=x","reason":""}},"saida":"buscar"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_url","url":"https://www.youtube.com","reason":"Abrindo YouTube"}},"saida":"globo"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_url","url":"https://www.youtube.com/results?search_query=lo-fi","reason":"Pesquisando lo-fi no YouTube"}},"saida":"buscar"}
+{"funcao":"icon_for","entrada":{"a":{"action":"open_url"}},"saida":"globo"}
+{"funcao":"icon_for","entrada":{"a":{"action":"right_click"}},"saida":"ponteiro"}
+{"funcao":"icon_for","entrada":{"a":{"action":"scroll","x":500,"y":500,"amount":-3,"reason":"Rolando para baixo"}},"saida":"rolar"}
+{"funcao":"icon_for","entrada":{"a":{"action":"scroll"}},"saida":"rolar"}
+{"funcao":"icon_for","entrada":{"a":{"action":"switch_tab","tab_id":7,"reason":"Indo para a aba solicitada"}},"saida":"abas"}
+{"funcao":"icon_for","entrada":{"a":{"action":"switch_tab","tab_id":7}},"saida":"abas"}
+{"funcao":"icon_for","entrada":{"a":{"action":"switch_tab"}},"saida":"abas"}
+{"funcao":"icon_for","entrada":{"a":{"action":"type","text":"João","reason":"Digitando na pesquisa"}},"saida":"lapis"}
+{"funcao":"icon_for","entrada":{"a":{"action":"type","text":"evil","reason":"Digitando"}},"saida":"lapis"}
+{"funcao":"icon_for","entrada":{"a":{"action":"type","text":"oi","reason":"","clear":true,"submit":true}},"saida":"lapis"}
+{"funcao":"icon_for","entrada":{"a":{"action":"type","text":"oi","submit":true,"reason":"Mandando oi"}},"saida":"lapis"}
+{"funcao":"icon_for","entrada":{"a":{"action":"type","text":"olá mundo","reason":"Escrevendo no Bloco de Notas"}},"saida":"lapis"}
+{"funcao":"icon_for","entrada":{"a":{"action":"type"}},"saida":"lapis"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait","ms":1,"reason":"Esperando a vez"}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait","ms":1,"reason":"Esperando"}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait","ms":100,"reason":"Turno 1"}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait","ms":100,"reason":"Turno 2"}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait","ms":2500,"reason":"Aguardando"}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait","ms":2500,"reason":"Esperando"}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait","ms":800}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"wait"}},"saida":"relogio"}
+{"funcao":"icon_for","entrada":{"a":{"action":"zoom"}},"saida":"zoom"}
+{"funcao":"point","entrada":{"a":{"action":"click","x":100,"y":200,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[80,120]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":104,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[83,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":108,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[86,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":112,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[89,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":116,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[93,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":120,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[96,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":124,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[99,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":128,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[102,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":132,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[105,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":136,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[109,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":140,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[112,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":144,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[115,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":148,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[118,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":150,"y":200,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[120,120]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":152,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[121,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":156,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[125,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":160,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[128,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":164,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[131,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":168,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[134,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":172,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[137,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":176,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[141,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":180,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[144,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":184,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[147,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":188,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[150,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":192,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[153,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":196,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[157,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":200,"y":200,"reason":"Clicando no ícone"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[160,120]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":200,"y":200,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[160,120]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":200,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[160,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":204,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[163,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":208,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[166,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":212,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[169,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":216,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[173,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":220,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[176,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":224,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[179,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":228,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[182,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":232,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[185,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":236,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[189,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":240,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[192,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":244,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[195,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":248,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[198,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":252,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[201,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":256,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[205,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":260,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[208,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":264,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[211,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":268,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[214,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":272,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[217,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":276,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[221,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":280,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[224,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":284,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[227,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":288,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[230,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":292,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[233,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":296,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[237,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Clicando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[240,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Passo 1"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[240,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Passo 2"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[240,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":300,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[240,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":304,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[243,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":308,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[246,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":312,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[249,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":316,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[252,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":320,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[256,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":324,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[259,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":328,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[262,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":332,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[265,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":336,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[268,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":340,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[272,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":344,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[275,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":348,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[278,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":352,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[281,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":356,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[284,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":360,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[288,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":364,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[291,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":368,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[294,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":372,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[297,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":376,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[300,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":380,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[304,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":384,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[307,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":388,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[310,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":392,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[313,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":396,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[316,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"effect":"none","reason":"Ação inofensiva"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"effect":"send","reason":"Confirmando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Clicando 1"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Clicando 2"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Clicando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Enviando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Excluindo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":400,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[320,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":404,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[323,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":408,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[326,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":412,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[329,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":416,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[332,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":420,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[336,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":424,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[339,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":428,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[342,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":432,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[345,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":436,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[348,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":440,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[352,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":444,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[355,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":448,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[358,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":452,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[361,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":456,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[364,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":460,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[368,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":464,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[371,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":468,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[374,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":472,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[377,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":476,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[380,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":480,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[384,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":484,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[387,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":488,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[390,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":492,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[393,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":496,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[396,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Abrindo o menu"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Avançando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Clicando no botão"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Clicando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Comprando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Enviando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Excluindo item após reobservar"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Excluindo item"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Pausando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":500,"reason":"Tentando de novo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":500,"y":900,"reason":"Focando o campo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,539]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":504,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[403,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":508,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[406,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":512,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[409,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":516,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[412,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":520,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[415,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":520,"y":500,"reason":"Clicando no ponto novo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[415,300]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":524,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[419,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":528,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[422,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":532,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[425,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":536,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[428,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":540,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[431,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":544,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[435,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":548,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[438,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":552,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[441,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":556,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[444,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":560,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[447,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":564,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[451,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":568,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[454,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":572,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[457,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":576,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[460,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":580,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[463,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":584,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[467,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":588,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[470,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":592,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[473,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":596,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[476,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":600,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[479,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":600,"y":400,"reason":"Tentando o outro botão"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[479,240]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":604,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[483,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":608,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[486,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":612,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[489,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":616,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[492,180]}}
+{"funcao":"point","entrada":{"a":{"action":"click","x":620,"y":300,"reason":"Passo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[495,180]}}
+{"funcao":"point","entrada":{"a":{"action":"drag","x":200,"y":200,"to_x":750,"to_y":684,"reason":"Arrastando"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[160,120]}}
+{"funcao":"point","entrada":{"a":{"action":"scroll","x":500,"y":500,"amount":-3,"reason":"Rolando para baixo"},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[400,300]}}
+{"funcao":"point","entrada":{"a":{"x":750,"y":684},"size":{"$tipo":"tupla","itens":[800,600]}},"saida":{"$tipo":"tupla","itens":[599,410]}}

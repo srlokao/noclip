@@ -1,0 +1,29 @@
+#![forbid(unsafe_code)]
+
+pub mod agente;
+pub mod atalho_global;
+pub mod atalhos;
+pub mod cancelamento;
+pub mod capsula;
+pub mod catalogo;
+pub mod config;
+pub mod contrato;
+pub mod controle;
+pub mod decisoes;
+pub mod descrever;
+pub mod diagnostico;
+pub mod elementos;
+pub mod estado;
+pub mod expressao;
+pub mod medidas;
+pub mod memoria;
+pub mod motor;
+pub mod plano;
+pub mod politica;
+pub mod prompt;
+pub mod quadro;
+pub mod semelhanca;
+pub mod texto;
+pub mod unicode_tabela;
+pub mod visao_decider;
+pub mod voz;

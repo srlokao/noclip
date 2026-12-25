@@ -1,0 +1,32 @@
+#include "version.h"
+
+1 ICON "../../ferramentas/noclip.ico"
+1 24 "noclip.manifest"
+
+1 VERSIONINFO
+FILEVERSION     NOCLIP_VER_MAJOR, NOCLIP_VER_MINOR, NOCLIP_VER_PATCH, 0
+PRODUCTVERSION  NOCLIP_VER_MAJOR, NOCLIP_VER_MINOR, NOCLIP_VER_PATCH, 0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          0x40004L
+FILETYPE        0x1L
+FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041604B0"
+        BEGIN
+            VALUE "CompanyName",      "Noclip"
+            VALUE "FileDescription",  "Noclip"
+            VALUE "FileVersion",      NOCLIP_VER_STR
+            VALUE "InternalName",     "Noclip"
+            VALUE "OriginalFilename", "Noclip.exe"
+            VALUE "ProductName",      "Noclip"
+            VALUE "ProductVersion",   NOCLIP_VER_STR
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0416, 1200
+    END
+END
